@@ -15,3 +15,5 @@
 2026-11-08T08:51:06.295Z renderFrame endpoint=http://127.0.0.1:3080 token=…gqM&ob=1 ob=true size=615x758 fullRefreshes=0
 2026-11-08T08:51:07.700Z setDraft 可用：已撤掉自动填充的焦点门控（框选即出现）
 2026-12-17T16:52:45.682Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-17T16:53:08.185Z renderFrame endpoint=http://127.0.0.1:3080 token=…FSc&ob=1 ob=true size=200x788 fullRefreshes=0
+2026-12-17T16:53:10.216Z setDraft 可用：已撤掉自动填充的焦点门控（框选即出现）
