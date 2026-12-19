@@ -13,13 +13,25 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "汇编语言/1 基础知识.md",
+                "file": "01 计算机基础/计算机网络.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "1 基础知识"
+              "title": "计算机网络"
+            }
+          },
+          {
+            "id": "63649d2fa5e1190e",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.15.1"
             }
           }
         ]
@@ -97,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "C语言/第五章 运算符.md",
+                "file": "00 知识库导航.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +128,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Python/第一章.md",
+                "file": "00 知识库导航.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -159,7 +171,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "汇编语言/1 基础知识.md",
+                "file": "01 计算机基础/计算机网络.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -184,53 +196,55 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "publish:发布更改": false,
-      "bases:新建数据库": false,
-      "dsh-harness:打开 DeepSeek Harness": false
+      "bases:新建数据库": false
     }
   },
-  "active": "6da30e8ef604683a",
+  "active": "b593f924fae629a4",
   "lastOpenFiles": [
-    "汇编语言/10 CALL和RET指令.md",
-    "Blender/快捷键.md",
-    "Linux命令速记.md",
-    "Blender",
-    "markdown 命令速记.md",
-    "未命名.md",
-    "Git/Git.md",
-    "汇编语言/9 转移指令原理.md",
-    "汇编语言/1 基础知识.md",
-    "C语言/8. 字符输入 输出和输入验证.md",
-    "C语言/7. C控制语句：分支和跳转.md",
-    "C语言/6. C控制语句：循环.md",
-    "C语言/5. 运算符.md",
-    "C语言/4. 字符串和格式化输入，输出.md",
-    "C语言/3. 数据和C.md",
-    "C语言/2. C语言概述.md",
-    "C语言/1. 初识C语言.md",
-    "汇编语言/11 标志寄存器.md",
-    "汇编语言/汇编语言附注.md",
-    "汇编语言/4 第一个程序.md",
-    "汇编语言/3 寄存器(内存访问).md",
-    "汇编语言/2 寄存器.md",
-    "汇编语言/8 数据处理的两个基本问题.md",
-    "汇编语言/7 更灵活的定位内存地址的方法.md",
-    "汇编语言/6 包含多个段的程序.md",
-    "汇编语言/5 BX和loop指令.md",
-    "化学/原子，化合物和离子.md",
-    "物理",
-    "有机化学",
-    "化学",
-    "Python",
-    "C语言/img/6fde24259df568666613c5ee92bbad39.jpg",
+    "06 自然科学/物理",
+    "06 自然科学/有机化学",
+    "06 自然科学/原子、分子、化合物与离子.md",
+    "06 自然科学",
+    "03 Linux/01 虚拟机的三种网络模式.md",
+    "01 计算机基础/计算机网络.md",
+    "03 Linux/Unix 与 Linux 的起源.md",
+    "03 Linux/Linux 命令速查.md",
+    "04 MySQL/01 关系数据库与表的关联.md",
+    "03 Linux/00 Linux 索引.md",
+    "01 计算机基础/8086 汇编/01 CPU、总线与存储器.md",
+    "未命名.base",
+    "02 编程语言/C 语言/01 从 C 源文件到可执行程序.md",
+    "00 知识库导航.md",
+    "05 工具/Markdown 与 Obsidian 速查.md",
+    "05 工具/Git 本地提交与远程同步.md",
+    "05 工具/本机服务地址备忘.md",
+    "05 工具/Blender 游标、吸附与旋转.md",
+    "02 编程语言/Python 容器与浅拷贝.md",
+    "01 计算机基础/进制转换、补码与位运算.md",
+    "02 编程语言/C++ 迭代器分类.md",
+    "02 编程语言/C 语言/08 字符输入、文件与输入验证.md",
+    "04 MySQL/02 MySQL 环境与练习数据.md",
+    "04 MySQL/00 MySQL 索引.md",
+    "05 工具/06 自然科学/原子、分子、化合物与离子.md",
+    "01 计算机基础/8086 汇编/10 CALL、RET 与子程序设计.md",
+    "05 工具",
+    "01 计算机基础/8086 汇编/09 JMP、条件转移与相对位移.md",
+    "02 编程语言/C 语言/07 分支、跳转与字符分类.md",
+    "02 编程语言/C 语言/06 循环与终止条件.md",
+    "05 工具/06 自然科学/物理",
+    "05 工具/06 自然科学/有机化学",
+    "05 工具/06 自然科学",
+    "02 编程语言",
+    "90 附件/C 语言/6fde24259df568666613c5ee92bbad39.jpg",
     "C语言/未命名",
-    "C语言/img/e7f57d69209428ce367a0d4ac9d2ae64.jpg",
-    "C语言/img/5d51687d319ddc409e2d6805f15797d1.jpg",
-    "C语言/img/e798047ab704b1e3b0bab185df8a11a4.jpg",
-    "C语言/img/cad9fe031e6cf425bdbcb75d5344fd9c.jpg",
-    "C语言/img/438ecd76e3558305b44cce16ebd3845e.jpg",
-    "C语言/img/ae3c4891489ca148f05a22dc0189f704.jpg",
-    "C语言/img/89622cab193ad3c9e9e9856dc012951c.jpg",
-    "C语言/img/197d401a7ca33e1bf2c62c08ef359cb6.jpg",
-    "C语言/img/610a5cd95e53bb4d1cb0b9a4a84c5d76.jpg"
+    "90 附件/C 语言/e7f57d69209428ce367a0d4ac9d2ae64.jpg",
+    "90 附件/C 语言/5d51687d319ddc409e2d6805f15797d1.jpg",
+    "90 附件/C 语言/e798047ab704b1e3b0bab185df8a11a4.jpg",
+    "90 附件/C 语言/cad9fe031e6cf425bdbcb75d5344fd9c.jpg",
+    "90 附件/C 语言/438ecd76e3558305b44cce16ebd3845e.jpg",
+    "90 附件/C 语言/ae3c4891489ca148f05a22dc0189f704.jpg",
+    "90 附件/C 语言/89622cab193ad3c9e9e9856dc012951c.jpg",
+    "90 附件/C 语言/197d401a7ca33e1bf2c62c08ef359cb6.jpg",
+    "90 附件/C 语言/610a5cd95e53bb4d1cb0b9a4a84c5d76.jpg"
   ]
 }

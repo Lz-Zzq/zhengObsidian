@@ -12,5 +12,8 @@
   "livePreview": true,
   "spellcheck": false,
   "trashOption": "local",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "showInlineTitle": false,
+  "propertiesInDocument": "hidden",
+  "attachmentFolderPath": "90 附件"
 }

@@ -7,5 +7,6 @@
   "baseFontSize": 15,
   "textFontFamily": "Microsoft YaHei",
   "interfaceFontFamily": "Microsoft YaHei",
-  "monospaceFontFamily": "Microsoft YaHei"
+  "monospaceFontFamily": "Microsoft YaHei",
+  "showRibbon": true
 }
