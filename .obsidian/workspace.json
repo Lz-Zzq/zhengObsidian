@@ -11,10 +11,24 @@
             "id": "f801732898d0aa73",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "关系图谱"
+              "type": "markdown",
+              "state": {
+                "file": "06 自然科学/化学/01 初中化学/初中化学 01 · 物质变化、证据与实验记录.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "初中化学 01 · 物质变化、证据与实验记录"
             }
           }
         ]
@@ -154,6 +168,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "06 自然科学/化学/01 初中化学/初中化学 01 · 物质变化、证据与实验记录.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -183,6 +198,8 @@
   },
   "active": "f801732898d0aa73",
   "lastOpenFiles": [
+    "06 自然科学/化学/01 初中化学/00 初中化学学习目录.md",
+    "06 自然科学/化学/02 高中化学/高中化学 12 · 晶体类型、晶胞与密度.md",
     "06 自然科学/物理/02 高中物理/高中物理 25 · 双缝干涉、衍射与电磁波.md",
     "未命名.base",
     "03 Linux/13 内核源码导读与备份恢复.md",
@@ -210,7 +227,6 @@
     "06 自然科学/物理/02 高中物理/高中物理 16 · 电学实验与仪表读数.md",
     "06 自然科学/物理/02 高中物理/高中物理 13 · 电势、电势能与电容器.md",
     "06 自然科学/物理/02 高中物理/高中物理 17 · 磁感应强度与安培力.md",
-    "06 自然科学/物理/02 高中物理/高中物理 15 · 电阻率、闭合电路与电源.md",
     "06 自然科学/物理/02 高中物理",
     "06 自然科学/物理/01 初中物理",
     "06 自然科学/学习工具",
