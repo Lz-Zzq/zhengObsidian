@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="同一个电路，改变 R₂ 一处　·　看两个表">
+<title>同一个电路，改变 R₂ 一处　·　看两个表</title>
+<rect x="0" y="0" width="760" height="330" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">同一个电路，改变 R</text>
+<text x="205.0" y="38.4" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#152E42">2</text>
+<text x="214.0" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42"> 一处　·　看两个表</text>
+<text x="130" y="70.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">正常</text>
+<polyline points="123.00,98.00 44.00,98.00 44.00,186.00 216.00,186.00 216.00,98.00 137.00,98.00" fill="none" stroke="#152E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="123.00,85.00 123.00,111.00" fill="none" stroke="#152E42" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="137.00,91.00 137.00,105.00" fill="none" stroke="#152E42" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="107" y="92.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#152E42">+</text>
+<ellipse cx="44" cy="134" rx="15" ry="15" fill="#FFFFFF" stroke="#445E73" stroke-width="1.7"/>
+<text x="44" y="139.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#152E42">A</text>
+<rect x="54" y="175" width="46" height="22" rx="2" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.5"/>
+<text x="68.5" y="190.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#2254AB">R</text>
+<text x="78.5" y="193.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="start" fill="#2254AB">1</text>
+<rect x="124" y="175" width="51" height="22" rx="2" fill="#DAF5EF" stroke="#00786E" stroke-width="1.5"/>
+<text x="140.5" y="190.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#00786E">R</text>
+<text x="150.5" y="193.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="start" fill="#00786E">2</text>
+<polyline points="114.00,186.00 114.00,239.00 185.00,239.00 185.00,186.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="114" cy="186" rx="3" ry="3" fill="#152E42" stroke="none" stroke-width="0"/>
+<ellipse cx="185" cy="186" rx="3" ry="3" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="105" y="213.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#445E73">A</text>
+<text x="196" y="213.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#445E73">B</text>
+<ellipse cx="149.5" cy="239" rx="15" ry="15" fill="#FFFFFF" stroke="#445E73" stroke-width="1.6"/>
+<text x="149.5" y="244.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#152E42">V</text>
+<rect x="25.0" y="271.5" width="210" height="43" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="130" y="298.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">1 A　/　3 V</text>
+<text x="352.5" y="70.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#B1394F">R</text>
+<text x="363.5" y="73.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#B1394F">2</text>
+<text x="370.5" y="70.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#B1394F"> 断路</text>
+<polyline points="373.00,98.00 294.00,98.00 294.00,186.00 466.00,186.00 466.00,98.00 387.00,98.00" fill="none" stroke="#152E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="373.00,85.00 373.00,111.00" fill="none" stroke="#152E42" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="387.00,91.00 387.00,105.00" fill="none" stroke="#152E42" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="357" y="92.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#152E42">+</text>
+<ellipse cx="294" cy="134" rx="15" ry="15" fill="#FFFFFF" stroke="#445E73" stroke-width="1.7"/>
+<text x="294" y="139.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#152E42">A</text>
+<rect x="304" y="175" width="46" height="22" rx="2" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.5"/>
+<text x="318.5" y="190.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#2254AB">R</text>
+<text x="328.5" y="193.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="start" fill="#2254AB">1</text>
+<polyline points="377.00,186.00 422.00,186.00" fill="none" stroke="#F6F9FC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="376" cy="186" rx="4" ry="4" fill="#FFFFFF" stroke="#B1394F" stroke-width="1.7"/>
+<ellipse cx="423" cy="186" rx="4" ry="4" fill="#FFFFFF" stroke="#B1394F" stroke-width="1.7"/>
+<text x="399.5" y="171.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#B1394F">断开</text>
+<polyline points="364.00,186.00 364.00,239.00 435.00,239.00 435.00,186.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="364" cy="186" rx="3" ry="3" fill="#152E42" stroke="none" stroke-width="0"/>
+<ellipse cx="435" cy="186" rx="3" ry="3" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="355" y="213.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#445E73">A</text>
+<text x="446" y="213.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#445E73">B</text>
+<ellipse cx="399.5" cy="239" rx="15" ry="15" fill="#FFFFFF" stroke="#445E73" stroke-width="1.6"/>
+<text x="399.5" y="244.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#152E42">V</text>
+<rect x="275.0" y="271.5" width="210" height="43" rx="9" fill="#FFE7EB" stroke="#B1394F" stroke-width="1.55"/>
+<text x="380" y="298.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#B1394F">0 A　/　6 V</text>
+<text x="594.5" y="70.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#2254AB">R</text>
+<text x="605.5" y="73.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#2254AB">2</text>
+<text x="612.5" y="70.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#2254AB"> 被旁路</text>
+<polyline points="623.00,98.00 544.00,98.00 544.00,186.00 716.00,186.00 716.00,98.00 637.00,98.00" fill="none" stroke="#152E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="623.00,85.00 623.00,111.00" fill="none" stroke="#152E42" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="637.00,91.00 637.00,105.00" fill="none" stroke="#152E42" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="607" y="92.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#152E42">+</text>
+<ellipse cx="544" cy="134" rx="15" ry="15" fill="#FFFFFF" stroke="#445E73" stroke-width="1.7"/>
+<text x="544" y="139.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#152E42">A</text>
+<rect x="554" y="175" width="46" height="22" rx="2" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.5"/>
+<text x="568.5" y="190.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#2254AB">R</text>
+<text x="578.5" y="193.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="start" fill="#2254AB">1</text>
+<rect x="624" y="175" width="51" height="22" rx="2" fill="#DAF5EF" stroke="#00786E" stroke-width="1.5"/>
+<text x="640.5" y="190.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#00786E">R</text>
+<text x="650.5" y="193.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="start" fill="#00786E">2</text>
+<polyline points="614.00,186.00 614.00,148.00 685.00,148.00 685.00,186.00" fill="none" stroke="#2254AB" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="650" y="131.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#2254AB">导线</text>
+<polyline points="614.00,186.00 614.00,239.00 685.00,239.00 685.00,186.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="614" cy="186" rx="3" ry="3" fill="#152E42" stroke="none" stroke-width="0"/>
+<ellipse cx="685" cy="186" rx="3" ry="3" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="605" y="213.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#445E73">A</text>
+<text x="696" y="213.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#445E73">B</text>
+<ellipse cx="649.5" cy="239" rx="15" ry="15" fill="#FFFFFF" stroke="#445E73" stroke-width="1.6"/>
+<text x="649.5" y="244.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#152E42">V</text>
+<rect x="525.0" y="271.5" width="210" height="43" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="630" y="298.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">2 A　/　0 V</text>
+<polyline points="255.00,56.00 255.00,309.00" fill="none" stroke="#B9CCDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="505.00,56.00 505.00,309.00" fill="none" stroke="#B9CCDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+</svg>

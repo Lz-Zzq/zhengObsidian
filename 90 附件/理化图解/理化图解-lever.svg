@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="324" viewBox="0 0 760 324" role="img" aria-label="找力臂时，作垂线的是支点">
+<title>找力臂时，作垂线的是支点</title>
+<rect x="0" y="0" width="760" height="324" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">找力臂时，作垂线的是支点</text>
+<polyline points="122.00,118.00 618.00,118.00" fill="none" stroke="#152E42" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="246" cy="118" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<polygon points="246.00,118.00 225.00,154.00 267.00,154.00" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="246" y="100.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">O</text>
+<polyline points="122.00,118.00 122.00,269.00" fill="none" stroke="#A85310" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="122.00,269.00 117.83,259.91 126.17,259.91" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="104" y="230.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#A85310">90 N</text>
+<polyline points="618.00,118.00 737.00,49.30" fill="none" stroke="#2254AB" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="618.00,118.00 280.00,313.10" fill="none" stroke="#2254AB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="618.00,118.00 456.00,211.50" fill="none" stroke="#2254AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="456.00,211.50 461.79,203.35 465.96,210.57" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="578" y="179.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#2254AB">斜拉力</text>
+<polyline points="246.00,118.00 339.00,279.08" fill="none" stroke="#00786E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<ellipse cx="339" cy="279.0807251039056" rx="4" ry="4" fill="#00786E" stroke="none" stroke-width="0"/>
+<polyline points="333.00,268.69 343.39,262.69 349.39,273.08" fill="none" stroke="#00786E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="247" y="223.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#00786E">力臂 0.30 m</text>
+<polyline points="566.90,147.50 566.65,147.05 566.40,146.60 566.15,146.15 565.91,145.70 565.67,145.24 565.43,144.79 565.20,144.33 564.97,143.86 564.75,143.40 564.53,142.93 564.31,142.47 564.10,142.00 563.89,141.53 563.69,141.05 563.49,140.58 563.30,140.10 563.11,139.62 562.92,139.14 562.74,138.66 562.56,138.18 562.38,137.69 562.21,137.21 562.05,136.72 561.89,136.23 561.73,135.74 561.58,135.25 561.43,134.76 561.29,134.26 561.15,133.77 561.01,133.27 560.88,132.77 560.75,132.27 560.63,131.77 560.51,131.27 560.40,130.77 560.29,130.27 560.18,129.76 560.08,129.26 559.99,128.75 559.90,128.25 559.81,127.74 559.73,127.23 559.65,126.72 559.57,126.21 559.50,125.70 559.44,125.19 559.38,124.68 559.32,124.17 559.27,123.65 559.22,123.14 559.18,122.63 559.14,122.12 559.11,121.60 559.08,121.09 559.06,120.57 559.04,120.06 559.02,119.54 559.01,119.03 559.00,118.51 559.00,118.00" fill="none" stroke="#A85310" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="529" y="146.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#A85310">30°</text>
+<polyline points="246.00,63.00 618.00,63.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="618.00,63.00 610.00,66.67 610.00,59.33" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="246.00,63.00 254.00,59.33 254.00,66.67" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="402.5" y="53.08" width="57.0" height="19.84" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="431" y="68.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#445E73">0.60 m</text>
+<text x="184" y="96.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#445E73">0.20 m</text>
+<text x="519" y="283.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#2254AB">斜线是力的作用线</text>
+</svg>

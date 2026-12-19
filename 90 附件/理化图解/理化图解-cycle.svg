@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="p–V 图上的一周 · 闭合区域的面积">
+<title>p–V 图上的一周 · 闭合区域的面积</title>
+<rect x="0" y="0" width="760" height="300" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">p–V 图上的一周 · 闭合区域的面积</text>
+<polyline points="104.00,242.00 104.00,62.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="104.00,62.00 107.67,70.00 100.33,70.00" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="103.00,240.00 695.00,240.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="695.00,240.00 687.00,243.67 687.00,236.33" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="693" y="266.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">体积 / L</text>
+<rect x="110" y="53.2" width="105.0" height="21.599999999999998" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="113" y="69.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#445E73">压强 / (10</text>
+<text x="180.0" y="63.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#445E73">5</text>
+<text x="186.0" y="69.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#445E73"> Pa)</text>
+<text x="87" y="171.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">1</text>
+<polyline points="104.00,166.00 302.00,166.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="87" y="97.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">2</text>
+<polyline points="104.00,92.00 302.00,92.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="302" y="265.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">1</text>
+<polyline points="302.00,166.00 302.00,240.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="500" y="265.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">2</text>
+<polyline points="500.00,166.00 500.00,240.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polygon points="302.00,92.00 500.00,92.00 500.00,166.00 302.00,166.00" fill="#DAF5EF" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="302.00,92.00 500.00,92.00" fill="none" stroke="#00786E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="416.84,92.00 407.75,96.17 407.75,87.83" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="302" cy="92" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="287" y="86.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">A</text>
+<polyline points="500.00,92.00 500.00,166.00" fill="none" stroke="#445E73" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500.00,134.92 495.83,125.83 504.17,125.83" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="500" cy="92" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="515" y="86.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">B</text>
+<polyline points="500.00,166.00 302.00,166.00" fill="none" stroke="#A85310" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="385.16,166.00 394.25,161.83 394.25,170.17" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="500" cy="166" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="515" y="183.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">C</text>
+<polyline points="302.00,166.00 302.00,92.00" fill="none" stroke="#445E73" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="302.00,123.08 306.17,132.17 297.83,132.17" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="302" cy="166" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="287" y="183.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">D</text>
+<text x="401" y="134.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">净功 100 J</text>
+<text x="401" y="69.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#00786E">膨胀  +200 J</text>
+<text x="401" y="199.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#A85310">压缩  −100 J</text>
+<text x="574" y="136.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#445E73">两侧竖直段等容</text>
+<text x="574" y="161.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#445E73">体积功均为 0</text>
+</svg>

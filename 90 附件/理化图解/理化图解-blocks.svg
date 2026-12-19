@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="349" viewBox="0 0 760 349" role="img" aria-label="滑块相对木板究竟滑了多远">
+<title>滑块相对木板究竟滑了多远</title>
+<rect x="0" y="0" width="760" height="349" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">滑块相对木板究竟滑了多远</text>
+<text x="31" y="83.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#445E73">起始</text>
+<text x="31" y="226.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#445E73">同速时</text>
+<rect x="124" y="138" width="459" height="26" rx="2" fill="#FFF0DA" stroke="#A85310" stroke-width="1.5"/>
+<rect x="101" y="97" width="46" height="41" rx="3" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.8"/>
+<polyline points="124.00,88.00 265.00,88.00" fill="none" stroke="#2254AB" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="265.00,88.00 256.18,92.04 256.18,83.96" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="200" y="75.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#2254AB">8 m/s</text>
+<polyline points="124.00,118.00 46.00,118.00" fill="none" stroke="#B1394F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="46.00,118.00 54.64,114.04 54.64,121.96" fill="#B1394F" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="159.00,151.00 237.00,151.00" fill="none" stroke="#B1394F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="237.00,151.00 228.36,154.96 228.36,147.04" fill="#B1394F" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="319" y="155.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#B1394F">一对摩擦力</text>
+<rect x="232" y="259" width="459" height="26" rx="2" fill="#FFF0DA" stroke="#A85310" stroke-width="1.5"/>
+<rect x="641" y="218" width="46" height="41" rx="3" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.8"/>
+<polyline points="664.00,209.00 709.00,209.00" fill="none" stroke="#2254AB" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="709.00,209.00 700.18,213.04 700.18,204.96" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="684" y="196.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#2254AB">2 m/s</text>
+<polyline points="397.00,272.00 442.00,272.00" fill="none" stroke="#2254AB" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="442.00,272.00 433.18,276.04 433.18,267.96" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="480" y="276.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2254AB">2 m/s</text>
+<polyline points="124.00,166.00 124.00,311.00" fill="none" stroke="#445E73" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="232.00,285.00 232.00,311.00" fill="none" stroke="#445E73" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="664.00,285.00 664.00,311.00" fill="none" stroke="#445E73" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="124.00,310.00 232.00,310.00" fill="none" stroke="#A85310" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="232.00,310.00 223.82,313.75 223.82,306.25" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="124.00,310.00 132.18,306.25 132.18,313.75" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="232.00,310.00 664.00,310.00" fill="none" stroke="#00786E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="664.00,310.00 655.82,313.75 655.82,306.25" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="232.00,310.00 240.18,306.25 240.18,313.75" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="178" y="334.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#A85310">木板 3 m</text>
+<text x="448" y="335.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#00786E">滑块相对木板 12 m</text>
+</svg>

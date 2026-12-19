@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="341" viewBox="0 0 760 341" role="img" aria-label="竖直圆周 · 两个位置要重新找圆心方向">
+<title>竖直圆周 · 两个位置要重新找圆心方向</title>
+<rect x="0" y="0" width="760" height="341" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">竖直圆周 · 两个位置要重新找圆心方向</text>
+<ellipse cx="217" cy="182" rx="112" ry="112" fill="none" stroke="#B9CCDA" stroke-width="2.4"/>
+<polyline points="217.00,70.00 217.00,294.00" fill="none" stroke="#B9CCDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<ellipse cx="217" cy="182" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="238" y="187.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#152E42">O</text>
+<polyline points="217.00,70.00 334.00,70.00" fill="none" stroke="#2254AB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="334.00,70.00 325.27,74.00 325.27,66.00" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="217" cy="70" rx="6" ry="6" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="265" y="58.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">v</text>
+<polyline points="217.00,80.00 217.00,155.00" fill="none" stroke="#00786E" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="217.00,155.00 212.96,146.18 221.04,146.18" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="185" y="115.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#00786E">向心</text>
+<text x="337" y="75.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#152E42">最高点</text>
+<polyline points="217.00,294.00 100.00,294.00" fill="none" stroke="#2254AB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="100.00,294.00 108.73,290.00 108.73,298.00" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="217" cy="294" rx="6" ry="6" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="169" y="282.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">v</text>
+<polyline points="217.00,284.00 217.00,209.00" fill="none" stroke="#00786E" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="217.00,209.00 221.04,217.82 212.96,217.82" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="185" y="258.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#00786E">向心</text>
+<text x="96" y="299.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#152E42">最低点</text>
+<rect x="410" y="55" width="321" height="252" rx="7" fill="#FFFFFF" stroke="#B9CCDA" stroke-width="1.6"/>
+<ellipse cx="480" cy="95" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<polyline points="471.00,100.00 471.00,147.00" fill="none" stroke="#A85310" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="471.00,147.00 467.00,138.27 475.00,138.27" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="489.00,100.00 489.00,137.00" fill="none" stroke="#00786E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="489.00,137.00 485.00,128.27 493.00,128.27" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="449" y="135.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#A85310">mg</text>
+<text x="504" y="129.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#00786E">T</text>
+<text x="619" y="95.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">顶点向下为正</text>
+<text x="553.5" y="124.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#2254AB">mg + T = mv</text>
+<text x="654.5" y="118.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#2254AB">2</text>
+<text x="661.5" y="124.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#2254AB"> / r</text>
+<ellipse cx="480" cy="239" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<polyline points="480.00,239.00 480.00,283.00" fill="none" stroke="#A85310" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="480.00,283.00 476.00,274.27 484.00,274.27" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="480.00,239.00 480.00,176.00" fill="none" stroke="#00786E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="480.00,176.00 484.00,184.73 476.00,184.73" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="458" y="273.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#A85310">mg</text>
+<text x="459" y="202.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#00786E">T</text>
+<text x="619" y="239.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">底点向上为正</text>
+<text x="553.5" y="268.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#2254AB">T − mg = mv</text>
+<text x="654.5" y="262.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#2254AB">2</text>
+<text x="661.5" y="268.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#2254AB"> / r</text>
+</svg>

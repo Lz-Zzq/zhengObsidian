@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="氢原子能级 · 向下发射，向上吸收">
+<title>氢原子能级 · 向下发射，向上吸收</title>
+<rect x="0" y="0" width="760" height="330" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">氢原子能级 · 向下发射，向上吸收</text>
+<text x="112" y="66.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#445E73">电离极限</text>
+<text x="731" y="66.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">0 eV</text>
+<polyline points="139.00,61.00 607.00,61.00" fill="none" stroke="#445E73" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="112" y="100.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#445E73">n = 4</text>
+<text x="731" y="100.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">−0.85 eV</text>
+<polyline points="139.00,95.00 607.00,95.00" fill="none" stroke="#152E42" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="131.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#445E73">n = 3</text>
+<text x="731" y="131.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">−1.51 eV</text>
+<polyline points="139.00,126.00 607.00,126.00" fill="none" stroke="#152E42" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="198.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#445E73">n = 2</text>
+<text x="731" y="198.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">−3.40 eV</text>
+<polyline points="139.00,193.00 607.00,193.00" fill="none" stroke="#152E42" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="299.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#445E73">n = 1</text>
+<text x="731" y="299.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">−13.60 eV</text>
+<polyline points="139.00,294.00 607.00,294.00" fill="none" stroke="#152E42" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="228.00,126.00 228.00,193.00" fill="none" stroke="#2254AB" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="228.00,193.00 223.91,184.09 232.09,184.09" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="252" y="166.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#2254AB">发射 1.89 eV</text>
+<polyline points="550.00,294.00 550.00,193.00" fill="none" stroke="#B1394F" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="550.00,193.00 554.09,201.91 545.91,201.91" fill="#B1394F" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="526" y="252.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#B1394F">吸收 10.20 eV</text>
+<polyline points="139.00,243.00 310.00,243.00" fill="none" stroke="#B9CCDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="193.0" y="235.32" width="62.0" height="17.36" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="224" y="248.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#445E73">间距压缩</text>
+</svg>

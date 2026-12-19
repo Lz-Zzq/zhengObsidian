@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="279" viewBox="0 0 760 279" role="img" aria-label="C₂H₆O 的两种连接方式">
+<title>C₂H₆O 的两种连接方式</title>
+<rect x="0" y="0" width="760" height="279" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">C</text>
+<text x="47.0" y="38.4" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#152E42">2</text>
+<text x="56.0" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">H</text>
+<text x="72.0" y="38.4" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#152E42">6</text>
+<text x="81.0" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">O 的两种连接方式</text>
+<text x="188" y="81.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#152E42">乙醇</text>
+<polyline points="98.00,151.00 188.00,151.00" fill="none" stroke="#152E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="98.00,151.00 98.00,109.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="89.0" y="99.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="98" y="114.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="98.00,151.00 98.00,193.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="89.0" y="183.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="98" y="198.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="98.00,151.00 54.00,151.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="45.0" y="141.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="54" y="156.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="188.00,151.00 278.00,151.00" fill="none" stroke="#152E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="188.00,151.00 188.00,109.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="179.0" y="99.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="188" y="114.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="188.00,151.00 188.00,193.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="179.0" y="183.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="188" y="198.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="278.00,151.00 322.00,151.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="313.0" y="141.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="322" y="156.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<rect x="88.5" y="138.6" width="19.0" height="24.8" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="98" y="158.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#2254AB">C</text>
+<rect x="178.5" y="138.6" width="19.0" height="24.8" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="188" y="158.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#2254AB">C</text>
+<rect x="267.0" y="138.6" width="22.0" height="24.8" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="278" y="158.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#B1394F">O</text>
+<text x="188" y="244.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">氧一侧连碳，另一侧连氢</text>
+<text x="569" y="81.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#152E42">二甲醚</text>
+<polyline points="479.00,151.00 569.00,151.00" fill="none" stroke="#152E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="479.00,151.00 479.00,109.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="470.0" y="99.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="479" y="114.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="479.00,151.00 479.00,193.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="470.0" y="183.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="479" y="198.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="479.00,151.00 435.00,151.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="426.0" y="141.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="435" y="156.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="569.00,151.00 659.00,151.00" fill="none" stroke="#152E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="659.00,151.00 659.00,109.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="650.0" y="99.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="659" y="114.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="659.00,151.00 659.00,193.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="650.0" y="183.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="659" y="198.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="659.00,151.00 703.00,151.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="694.0" y="141.7" width="18.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="703" y="156.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">H</text>
+<rect x="469.5" y="138.6" width="19.0" height="24.8" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="479" y="158.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#2254AB">C</text>
+<rect x="558.0" y="138.6" width="22.0" height="24.8" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="569" y="158.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#B1394F">O</text>
+<rect x="649.5" y="138.6" width="19.0" height="24.8" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="659" y="158.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#2254AB">C</text>
+<text x="569" y="244.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">氧的两侧都连碳</text>
+<polyline points="380.00,56.00 380.00,251.00" fill="none" stroke="#B9CCDA" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+</svg>

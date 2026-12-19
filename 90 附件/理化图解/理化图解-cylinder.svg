@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" role="img" aria-label="排水法 · 两次读数相减">
+<title>排水法 · 两次读数相减</title>
+<rect x="0" y="0" width="760" height="290" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">排水法 · 两次读数相减</text>
+<rect x="134" y="152.0" width="96" height="84.0" rx="0" fill="#CAE7FF" stroke="none" stroke-width="0"/>
+<polyline points="134.00,56.00 134.00,236.00 230.00,236.00 230.00,56.00" fill="none" stroke="#152E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="229.00,146.00 228.94,146.31 228.74,146.63 228.42,146.94 227.97,147.25 227.40,147.55 226.70,147.85 225.88,148.15 224.94,148.44 223.88,148.72 222.70,149.00 221.42,149.27 220.02,149.53 218.53,149.78 216.93,150.01 215.23,150.24 213.45,150.46 211.58,150.66 209.63,150.85 207.60,151.03 205.50,151.20 203.34,151.35 201.12,151.48 198.84,151.60 196.52,151.71 194.16,151.80 191.77,151.87 189.35,151.93 186.91,151.97 184.46,151.99 182.00,152.00 179.54,151.99 177.09,151.97 174.65,151.93 172.23,151.87 169.84,151.80 167.48,151.71 165.16,151.60 162.88,151.48 160.66,151.35 158.50,151.20 156.40,151.03 154.37,150.85 152.42,150.66 150.55,150.46 148.77,150.24 147.07,150.01 145.47,149.78 143.98,149.53 142.58,149.27 141.30,149.00 140.12,148.72 139.06,148.44 138.12,148.15 137.30,147.85 136.60,147.55 136.03,147.25 135.58,146.94 135.26,146.63 135.06,146.31 135.00,146.00" fill="none" stroke="#2254AB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="112.00,237.00 252.00,237.00" fill="none" stroke="#152E42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230.00,236.00 215.00,236.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230.00,222.00 223.00,222.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230.00,208.00 215.00,208.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236" y="212.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">10</text>
+<polyline points="230.00,194.00 223.00,194.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230.00,180.00 215.00,180.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236" y="184.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">20</text>
+<polyline points="230.00,166.00 223.00,166.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230.00,152.00 215.00,152.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236" y="156.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">30</text>
+<polyline points="230.00,138.00 223.00,138.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230.00,124.00 215.00,124.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236" y="128.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">40</text>
+<polyline points="230.00,110.00 223.00,110.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230.00,96.00 215.00,96.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236" y="100.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">50</text>
+<polyline points="230.00,82.00 223.00,82.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230.00,68.00 215.00,68.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236" y="72.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">60</text>
+<polyline points="52.00,152.00 206.00,152.00" fill="none" stroke="#B1394F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="92" y="142.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">30 mL</text>
+<text x="182" y="267.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#152E42">放入前</text>
+<rect x="518" y="96.0" width="96" height="140.0" rx="0" fill="#CAE7FF" stroke="none" stroke-width="0"/>
+<polyline points="518.00,56.00 518.00,236.00 614.00,236.00 614.00,56.00" fill="none" stroke="#152E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="613.00,90.00 612.94,90.31 612.74,90.63 612.42,90.94 611.97,91.25 611.40,91.55 610.70,91.85 609.88,92.15 608.94,92.44 607.88,92.72 606.70,93.00 605.42,93.27 604.02,93.53 602.53,93.78 600.93,94.01 599.23,94.24 597.45,94.46 595.58,94.66 593.63,94.85 591.60,95.03 589.50,95.20 587.34,95.35 585.12,95.48 582.84,95.60 580.52,95.71 578.16,95.80 575.77,95.87 573.35,95.93 570.91,95.97 568.46,95.99 566.00,96.00 563.54,95.99 561.09,95.97 558.65,95.93 556.23,95.87 553.84,95.80 551.48,95.71 549.16,95.60 546.88,95.48 544.66,95.35 542.50,95.20 540.40,95.03 538.37,94.85 536.42,94.66 534.55,94.46 532.77,94.24 531.07,94.01 529.47,93.78 527.98,93.53 526.58,93.27 525.30,93.00 524.12,92.72 523.06,92.44 522.12,92.15 521.30,91.85 520.60,91.55 520.03,91.25 519.58,90.94 519.26,90.63 519.06,90.31 519.00,90.00" fill="none" stroke="#2254AB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="496.00,237.00 636.00,237.00" fill="none" stroke="#152E42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="614.00,236.00 599.00,236.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="614.00,222.00 607.00,222.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="614.00,208.00 599.00,208.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="212.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">10</text>
+<polyline points="614.00,194.00 607.00,194.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="614.00,180.00 599.00,180.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="184.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">20</text>
+<polyline points="614.00,166.00 607.00,166.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="614.00,152.00 599.00,152.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="156.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">30</text>
+<polyline points="614.00,138.00 607.00,138.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="614.00,124.00 599.00,124.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="128.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">40</text>
+<polyline points="614.00,110.00 607.00,110.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="614.00,96.00 599.00,96.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="100.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">50</text>
+<polyline points="614.00,82.00 607.00,82.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="614.00,68.00 599.00,68.00" fill="none" stroke="#152E42" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="72.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">60</text>
+<polyline points="436.00,96.00 590.00,96.00" fill="none" stroke="#B1394F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="476" y="86.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">50 mL</text>
+<polygon points="536.00,224.00 545.00,177.00 575.00,164.00 598.00,199.00 587.00,235.00 545.00,235.00" fill="#859CB1" stroke="#445E73" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="566" y="267.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#152E42">完全浸没</text>
+<polyline points="300.00,159.00 450.00,159.00" fill="none" stroke="#00786E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="450.00,159.00 441.82,162.75 441.82,155.25" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="375" y="144.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">增加 20 mL</text>
+</svg>

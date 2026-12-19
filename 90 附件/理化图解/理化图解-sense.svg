@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="305" viewBox="0 0 760 305" role="img" aria-label="光照使光敏电阻减小　·　分压取自哪一段？">
+<title>光照使光敏电阻减小　·　分压取自哪一段？</title>
+<rect x="0" y="0" width="760" height="305" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">光照使光敏电阻减小　·　分压取自哪一段？</text>
+<text x="53" y="77.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#445E73">6 V</text>
+<text x="53" y="274.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#445E73">0 V</text>
+<polyline points="118.00,70.00 118.00,270.00" fill="none" stroke="#152E42" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="118" cy="70" rx="4" ry="4" fill="#2254AB" stroke="none" stroke-width="0"/>
+<ellipse cx="118" cy="270" rx="4" ry="4" fill="#2254AB" stroke="none" stroke-width="0"/>
+<rect x="105" y="89" width="26" height="59" rx="2" fill="#E5EFFF" stroke="#2254AB" stroke-width="2.3"/>
+<rect x="105" y="189" width="26" height="59" rx="2" fill="#DAF5EF" stroke="#00786E" stroke-width="2.3"/>
+<polyline points="63.00,94.00 97.00,110.00" fill="none" stroke="#A85310" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="97.00,110.00 87.90,109.91 91.13,103.05" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="63.00,111.00 97.00,127.00" fill="none" stroke="#A85310" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="97.00,127.00 87.90,126.91 91.13,120.05" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="146" y="113.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#2254AB">光敏电阻</text>
+<text x="146" y="139.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#445E73">4 kΩ → 1 kΩ</text>
+<text x="146" y="214.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#00786E">定值电阻</text>
+<text x="146" y="240.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#445E73">2 kΩ</text>
+<ellipse cx="118" cy="169" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<polyline points="118.00,169.00 289.00,169.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="289.00,169.00 280.82,172.75 280.82,165.25" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="298" y="174.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#445E73">取样</text>
+<text x="430" y="75.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">弱光</text>
+<rect x="364" y="94" width="132" height="112" rx="2" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.5"/>
+<rect x="364" y="206" width="132" height="56" rx="2" fill="#DAF5EF" stroke="#00786E" stroke-width="1.5"/>
+<text x="430" y="155.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">光敏　4 V</text>
+<text x="430" y="239.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">定值　2 V</text>
+<text x="430" y="287.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#445E73">总电压 6 V</text>
+<text x="632" y="75.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">强光</text>
+<rect x="566" y="94" width="132" height="56" rx="2" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.5"/>
+<rect x="566" y="150" width="132" height="112" rx="2" fill="#DAF5EF" stroke="#00786E" stroke-width="1.5"/>
+<text x="632" y="127.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">光敏　2 V</text>
+<text x="632" y="211.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">定值　4 V</text>
+<text x="632" y="287.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#445E73">总电压 6 V</text>
+<polyline points="505.00,178.00 558.00,178.00" fill="none" stroke="#A85310" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="558.00,178.00 549.46,181.92 549.46,174.08" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

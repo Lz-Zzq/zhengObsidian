@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="342" viewBox="0 0 760 342" role="img" aria-label="平面镜成像 · 光从哪里来，像在何处">
+<title>平面镜成像 · 光从哪里来，像在何处</title>
+<rect x="0" y="0" width="760" height="342" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">平面镜成像 · 光从哪里来，像在何处</text>
+<rect x="382" y="57" width="343" height="250" rx="0" fill="#EDF2F9" stroke="none" stroke-width="0"/>
+<polyline points="381.00,55.00 381.00,310.00" fill="none" stroke="#445E73" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,62.00 392.00,53.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,80.00 392.00,71.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,98.00 392.00,89.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,116.00 392.00,107.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,134.00 392.00,125.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,152.00 392.00,143.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,170.00 392.00,161.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,188.00 392.00,179.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,206.00 392.00,197.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,224.00 392.00,215.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,242.00 392.00,233.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,260.00 392.00,251.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,278.00 392.00,269.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.00,296.00 392.00,287.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="202.00,98.00 560.00,98.00" fill="none" stroke="#445E73" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="202.00,98.00 381.00,153.00" fill="none" stroke="#2254AB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="381.00,153.00 371.58,154.25 373.91,146.68" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="381.00,153.00 161.00,220.60" fill="none" stroke="#00786E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="161.00,220.60 168.09,214.28 170.42,221.85" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="381.00,153.00 560.00,98.00" fill="none" stroke="#00786E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="202.00,98.00 381.00,185.00" fill="none" stroke="#2254AB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="381.00,185.00 371.50,184.79 374.96,177.66" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="381.00,185.00 161.00,291.93" fill="none" stroke="#00786E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="161.00,291.93 167.04,284.59 170.50,291.71" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="381.00,185.00 560.00,98.00" fill="none" stroke="#00786E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<ellipse cx="202" cy="98" rx="5" ry="5" fill="#2254AB" stroke="none" stroke-width="0"/>
+<text x="202" y="78.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">物点 A</text>
+<ellipse cx="560" cy="98" rx="5" ry="5" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="560" y="78.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">虚像 A′</text>
+<text x="400" y="208.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#152E42">O</text>
+<ellipse cx="381" cy="185" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="304" y="82.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">等距</text>
+<text x="470" y="82.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">等距</text>
+<text x="443" y="291.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#445E73">镜后</text>
+<text x="547" y="235.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#00786E">反向延长线</text>
+<polyline points="545.00,210.00 491.00,135.00" fill="none" stroke="#00786E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polygon points="491.00,135.00 498.30,139.15 492.62,143.24" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="90" y="269.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#00786E">观察一侧</text>
+<text x="329" y="295.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#445E73">镜面</text>
+</svg>

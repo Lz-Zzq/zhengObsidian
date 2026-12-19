@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="307" viewBox="0 0 760 307" role="img" aria-label="平行板偏转 · 板间加速，板外沿切线走">
+<title>平行板偏转 · 板间加速，板外沿切线走</title>
+<rect x="0" y="0" width="760" height="307" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">平行板偏转 · 板间加速，板外沿切线走</text>
+<rect x="154" y="82" width="333" height="160" rx="0" fill="#E5EFFF" stroke="none" stroke-width="0"/>
+<polyline points="154.00,79.00 487.00,79.00" fill="none" stroke="#B1394F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172" y="67.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">+</text>
+<text x="214" y="67.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">+</text>
+<text x="256" y="67.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">+</text>
+<text x="298" y="67.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">+</text>
+<text x="340" y="67.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">+</text>
+<text x="382" y="67.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">+</text>
+<text x="424" y="67.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">+</text>
+<text x="466" y="67.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#B1394F">+</text>
+<polyline points="154.00,244.00 487.00,244.00" fill="none" stroke="#2254AB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172" y="266.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">−</text>
+<text x="214" y="266.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">−</text>
+<text x="256" y="266.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">−</text>
+<text x="298" y="266.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">−</text>
+<text x="340" y="266.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">−</text>
+<text x="382" y="266.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">−</text>
+<text x="424" y="266.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">−</text>
+<text x="466" y="266.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">−</text>
+<polyline points="194.00,100.00 194.00,224.00" fill="none" stroke="#B9CCDA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polygon points="194.00,224.00 190.25,215.82 197.75,215.82" fill="#B9CCDA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="278.00,100.00 278.00,224.00" fill="none" stroke="#B9CCDA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polygon points="278.00,224.00 274.25,215.82 281.75,215.82" fill="#B9CCDA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="362.00,100.00 362.00,224.00" fill="none" stroke="#B9CCDA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polygon points="362.00,224.00 358.25,215.82 365.75,215.82" fill="#B9CCDA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="446.00,100.00 446.00,224.00" fill="none" stroke="#B9CCDA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polygon points="446.00,224.00 442.25,215.82 449.75,215.82" fill="#B9CCDA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="272.0" y="104.7" width="78.0" height="18.6" rx="3" fill="#E5EFFF" stroke="none" stroke-width="0"/>
+<text x="311" y="119.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#2254AB">匀强电场 E</text>
+<polyline points="152.00,161.00 686.00,161.00" fill="none" stroke="#445E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="38.00,161.00 151.00,161.00" fill="none" stroke="#00786E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="151.00,161.00 141.91,165.17 141.91,156.83" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="87" y="143.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#00786E">正电荷</text>
+<polyline points="154.00,161.00 157.33,161.00 160.66,161.01 163.99,161.03 167.32,161.05 170.65,161.07 173.98,161.10 177.31,161.14 180.64,161.19 183.97,161.23 187.30,161.29 190.63,161.35 193.96,161.42 197.29,161.49 200.62,161.57 203.95,161.65 207.28,161.74 210.61,161.84 213.94,161.94 217.27,162.05 220.60,162.16 223.93,162.28 227.26,162.40 230.59,162.53 233.92,162.67 237.25,162.81 240.58,162.96 243.91,163.11 247.24,163.27 250.57,163.44 253.90,163.61 257.23,163.79 260.56,163.97 263.89,164.16 267.22,164.35 270.55,164.55 273.88,164.76 277.21,164.97 280.54,165.19 283.87,165.41 287.20,165.64 290.53,165.87 293.86,166.12 297.19,166.36 300.52,166.61 303.85,166.87 307.18,167.14 310.51,167.41 313.84,167.68 317.17,167.96 320.50,168.25 323.83,168.54 327.16,168.84 330.49,169.15 333.82,169.46 337.15,169.77 340.48,170.09 343.81,170.42 347.14,170.76 350.47,171.09 353.80,171.44 357.13,171.79 360.46,172.15 363.79,172.51 367.12,172.88 370.45,173.25 373.78,173.63 377.11,174.02 380.44,174.41 383.77,174.81 387.10,175.21 390.43,175.62 393.76,176.03 397.09,176.45 400.42,176.88 403.75,177.31 407.08,177.75 410.41,178.19 413.74,178.64 417.07,179.10 420.40,179.56 423.73,180.03 427.06,180.50 430.39,180.98 433.72,181.46 437.05,181.95 440.38,182.45 443.71,182.95 447.04,183.46 450.37,183.97 453.70,184.49 457.03,185.01 460.36,185.55 463.69,186.08 467.02,186.62 470.35,187.17 473.68,187.73 477.01,188.29 480.34,188.85 483.67,189.42 487.00,190.00" fill="none" stroke="#00786E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="487" cy="190" rx="4" ry="4" fill="#00786E" stroke="none" stroke-width="0"/>
+<polyline points="487.00,190.00 686.00,224.66" fill="none" stroke="#00786E" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="686.00,224.66 676.43,227.18 677.84,219.05" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="687.00,89.00 687.00,263.00" fill="none" stroke="#152E42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="688" y="72.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#152E42">荧光屏</text>
+<polyline points="521.00,161.00 521.00,190.00" fill="none" stroke="#A85310" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="521.00,190.00 517.41,182.18 524.59,182.18" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="521.00,161.00 524.59,168.82 517.41,168.82" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="538" y="179.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#A85310">y</text>
+<polyline points="128.00,82.00 128.00,241.00" fill="none" stroke="#445E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="128.00,241.00 124.46,233.27 131.54,233.27" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="128.00,82.00 131.54,89.73 124.46,89.73" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="110" y="113.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#445E73">d</text>
+<polyline points="154.00,284.00 487.00,284.00" fill="none" stroke="#445E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="487.00,284.00 479.27,287.54 479.27,280.46" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="154.00,284.00 161.73,280.46 161.73,287.54" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="297.0" y="274.7" width="48.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="321" y="289.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">长度 L</text>
+<text x="592" y="255.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#00786E">板外匀速直线运动</text>
+</svg>

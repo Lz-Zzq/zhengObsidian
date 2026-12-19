@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="339" viewBox="0 0 760 339" role="img" aria-label="先辨认主链，再反推单体">
+<title>先辨认主链，再反推单体</title>
+<rect x="0" y="0" width="760" height="339" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">先辨认主链，再反推单体</text>
+<text x="32" y="89.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#2254AB">加聚</text>
+<text x="150.5" y="90.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#152E42">n  CH</text>
+<text x="204.5" y="94.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#152E42">2</text>
+<text x="213.5" y="90.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#152E42"> = CH — CH</text>
+<text x="332.5" y="94.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#152E42">3</text>
+<polyline points="390.00,83.00 466.00,83.00" fill="none" stroke="#2254AB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="466.00,83.00 457.27,87.00 457.27,79.00" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="494.0" y="89.7" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#2254AB">[ — CH</text>
+<text x="563.0" y="93.4" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#2254AB">2</text>
+<text x="572.0" y="89.7" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#2254AB"> — CH — ] n</text>
+<polyline points="625.00,100.00 625.00,120.00" fill="none" stroke="#2254AB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="609.5" y="140.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#2254AB">CH</text>
+<text x="633.5" y="143.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#2254AB">3</text>
+<polyline points="27.00,161.00 731.00,161.00" fill="none" stroke="#B9CCDA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="209.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786E">聚酯水解</text>
+<text x="206.5" y="210.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#A85310">— CO — C</text>
+<text x="298.5" y="214.1" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#A85310">6</text>
+<text x="307.5" y="210.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#A85310">H</text>
+<text x="322.5" y="214.1" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#A85310">4</text>
+<text x="331.5" y="210.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#A85310"> — CO</text>
+<polyline points="396.00,204.00 447.00,204.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="455.5" y="210.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#00786E">O — CH</text>
+<text x="526.5" y="214.1" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#00786E">2</text>
+<text x="535.5" y="210.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#00786E"> — CH</text>
+<text x="591.5" y="214.1" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#00786E">2</text>
+<text x="600.5" y="210.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#00786E"> — O —</text>
+<polyline points="421.00,179.00 421.00,226.00" fill="none" stroke="#B1394F" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="421" y="246.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#B1394F">在酯键处断开</text>
+<polyline points="296.00,225.00 296.00,270.00" fill="none" stroke="#A85310" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="296.00,270.00 292.08,261.46 299.92,261.46" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="567.00,225.00 567.00,270.00" fill="none" stroke="#00786E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="567.00,270.00 563.08,261.46 570.92,261.46" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="139.0" y="276.5" width="264" height="43" rx="9" fill="#FFF0DA" stroke="#A85310" stroke-width="1.55"/>
+<text x="169.5" y="303.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#A85310">HOOC — C</text>
+<text x="261.5" y="307.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#A85310">6</text>
+<text x="269.5" y="303.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#A85310">H</text>
+<text x="283.5" y="307.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#A85310">4</text>
+<text x="291.5" y="303.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#A85310"> — COOH</text>
+<rect x="452.0" y="276.5" width="242" height="43" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="470.0" y="303.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786E">HO — CH</text>
+<text x="551.0" y="307.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#00786E">2</text>
+<text x="559.0" y="303.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786E"> — CH</text>
+<text x="612.0" y="307.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#00786E">2</text>
+<text x="620.0" y="303.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786E"> — OH</text>
+</svg>

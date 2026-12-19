@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="334" viewBox="0 0 760 334" role="img" aria-label="纸层析　·　比较斑点到同一原线的距离">
+<title>纸层析　·　比较斑点到同一原线的距离</title>
+<rect x="0" y="0" width="760" height="334" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">纸层析　·　比较斑点到同一原线的距离</text>
+<rect x="67" y="63" width="399" height="233" rx="2" fill="#FFFFFF" stroke="#B9CCDA" stroke-width="1.4"/>
+<polyline points="77.00,265.00 455.00,265.00" fill="none" stroke="#445E73" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="77.00,89.00 455.00,89.00" fill="none" stroke="#2254AB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="491" y="92.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#2254AB">溶剂前沿</text>
+<text x="491" y="270.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#445E73">原线</text>
+<polyline points="80.00,221.00 455.00,221.00" fill="none" stroke="#A85310" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<ellipse cx="267" cy="221" rx="14" ry="8" fill="#FFF0DA" stroke="#A85310" stroke-width="2"/>
+<ellipse cx="142" cy="221" rx="14" ry="8" fill="#FFF0DA" stroke="#A85310" stroke-width="2"/>
+<text x="491" y="226.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#A85310">2.0 cm　Rf = 0.25</text>
+<polyline points="80.00,133.00 455.00,133.00" fill="none" stroke="#00786E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<ellipse cx="267" cy="133" rx="14" ry="8" fill="#DAF5EF" stroke="#00786E" stroke-width="2"/>
+<ellipse cx="392" cy="133" rx="14" ry="8" fill="#DAF5EF" stroke="#00786E" stroke-width="2"/>
+<text x="491" y="138.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#00786E">6.0 cm　Rf = 0.75</text>
+<ellipse cx="142" cy="265" rx="3.5" ry="3.5" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="142" y="286.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#152E42">对照 A</text>
+<ellipse cx="267" cy="265" rx="3.5" ry="3.5" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="267" y="286.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#152E42">混合样</text>
+<ellipse cx="392" cy="265" rx="3.5" ry="3.5" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="392" y="286.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#152E42">对照 B</text>
+<polyline points="41.00,89.00 41.00,265.00" fill="none" stroke="#2254AB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="41.00,265.00 37.37,257.09 44.63,257.09" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="41.00,89.00 44.63,96.91 37.37,96.91" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="21.0" y="168.32" width="40.0" height="17.36" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="41" y="181.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#2254AB">8 cm</text>
+<text x="380" y="320.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">把原线当作起点。样品斑点的相对位置要与同条件下的对照一起读。</text>
+</svg>

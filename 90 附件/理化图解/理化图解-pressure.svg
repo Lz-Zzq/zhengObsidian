@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="285" viewBox="0 0 760 285" role="img" aria-label="同一深度的水压与容器形状无关">
+<title>同一深度的水压与容器形状无关</title>
+<rect x="0" y="0" width="760" height="285" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">同一深度的水压与容器形状无关</text>
+<polygon points="100.00,88.00 258.00,88.00 258.00,237.00 100.00,237.00" fill="#E5EFFF" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="100.00,60.00 100.00,237.00 258.00,237.00 258.00,60.00" fill="none" stroke="#152E42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="100.00,88.00 258.00,88.00" fill="none" stroke="#2254AB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="422.00,88.00 558.00,88.00 687.00,237.00 353.00,237.00" fill="#E5EFFF" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="435.00,60.00 353.00,237.00 687.00,237.00 534.00,60.00" fill="none" stroke="#152E42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="422.00,88.00 558.00,88.00" fill="none" stroke="#2254AB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="85.00,147.00 636.00,147.00" fill="none" stroke="#00786E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<ellipse cx="179" cy="147" rx="6" ry="6" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="197" y="139.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">A</text>
+<ellipse cx="480" cy="147" rx="6" ry="6" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="498" y="139.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">B</text>
+<ellipse cx="567" cy="211" rx="6" ry="6" fill="#A85310" stroke="none" stroke-width="0"/>
+<text x="585" y="203.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A85310">C</text>
+<polyline points="68.00,88.00 68.00,147.00" fill="none" stroke="#00786E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="68.00,147.00 64.25,138.82 71.75,138.82" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="68.00,88.00 71.75,96.18 64.25,96.18" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="42" y="124.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#00786E">h</text>
+<polyline points="716.00,88.00 716.00,211.00" fill="none" stroke="#A85310" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="716.00,211.00 712.25,202.82 719.75,202.82" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="716.00,88.00 719.75,96.18 712.25,96.18" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="698" y="155.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#A85310">H</text>
+<polyline points="562.00,88.00 716.00,88.00" fill="none" stroke="#B9CCDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="567.00,211.00 716.00,211.00" fill="none" stroke="#B9CCDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="381" y="268.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">A、B 等深，压强相同。C 的深度更大，压强也更大。</text>
+</svg>

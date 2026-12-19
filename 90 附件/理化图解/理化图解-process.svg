@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="318" viewBox="0 0 760 318" role="img" aria-label="过滤前后的去向 · 目标元素是镁">
+<title>过滤前后的去向 · 目标元素是镁</title>
+<rect x="0" y="0" width="760" height="318" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">过滤前后的去向 · 目标元素是镁</text>
+<rect x="20.5" y="87.0" width="137" height="68" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="89" y="116.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">原溶液</text>
+<text x="49.0" y="138.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#152E42">Fe</text>
+<text x="64.0" y="133.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#152E42">3+</text>
+<text x="78.0" y="138.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#152E42">、Mg</text>
+<text x="115.0" y="133.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#152E42">2+</text>
+<polyline points="158.00,121.00 251.00,121.00" fill="none" stroke="#00786E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="251.00,121.00 242.46,124.92 242.46,117.08" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="204" y="98.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#445E73">调 pH 至 5</text>
+<rect x="251.5" y="87.0" width="125" height="68" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="314" y="116.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">过滤一次</text>
+<text x="314" y="138.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">先除杂</text>
+<polyline points="377.00,121.00 517.00,121.00" fill="none" stroke="#00786E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="517.00,121.00 508.46,124.92 508.46,117.08" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="447" y="88.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#00786E">保留含镁滤液</text>
+<text x="447" y="147.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#445E73">调 pH 至 11</text>
+<rect x="517.0" y="87.0" width="168" height="68" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="601" y="116.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">过滤第二次</text>
+<text x="601" y="138.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">收集目标沉淀</text>
+<polyline points="314.00,155.00 314.00,221.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="314.00,221.00 310.25,212.82 317.75,212.82" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="238.5" y="223.0" width="151" height="62" rx="9" fill="#FFF0DA" stroke="#A85310" stroke-width="1.55"/>
+<text x="279.5" y="248.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#A85310">Fe(OH)</text>
+<text x="340.5" y="252.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#A85310">3</text>
+<text x="314" y="271.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">含铁滤渣</text>
+<polyline points="652.00,155.00 652.00,221.00" fill="none" stroke="#00786E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="652.00,221.00 648.00,212.27 656.00,212.27" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="569.5" y="223.0" width="165" height="62" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="613.0" y="248.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786E">Mg(OH)</text>
+<text x="683.0" y="252.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#00786E">2</text>
+<text x="652" y="271.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">洗涤后保留</text>
+<polyline points="536.00,155.00 474.00,221.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polygon points="474.00,221.00 476.80,212.66 482.15,217.68" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="408.5" y="223.0" width="137" height="62" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="477" y="248.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">母液</text>
+<text x="477" y="271.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">或有少量镁</text>
+<text x="114" y="258.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">物料去向分两支</text>
+</svg>

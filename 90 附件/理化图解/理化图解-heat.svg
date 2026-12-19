@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="308" viewBox="0 0 760 308" role="img" aria-label="从冰到水蒸气 · 纯水的加热曲线">
+<title>从冰到水蒸气 · 纯水的加热曲线</title>
+<rect x="0" y="0" width="760" height="308" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">从冰到水蒸气 · 纯水的加热曲线</text>
+<polyline points="83.00,233.00 83.00,56.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="83.00,56.00 86.67,64.00 79.33,64.00" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="82.00,231.00 715.00,231.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="715.00,231.00 707.00,234.67 707.00,227.33" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="713" y="257.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">加热时间</text>
+<rect x="89" y="48.7" width="65.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="92" y="63.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#445E73">温度 / ℃</text>
+<polyline points="84.00,106.00 678.00,106.00" fill="none" stroke="#D9E5EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="67" y="111.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">100</text>
+<text x="67" y="236.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#445E73">0</text>
+<polyline points="83.00,231.00 83.00,284.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="105.00,277.00 159.00,231.00" fill="none" stroke="#2254AB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="159" cy="231" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<polyline points="159.00,231.00 301.00,231.00" fill="none" stroke="#A85310" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="301" cy="231" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<polyline points="301.00,231.00 477.00,106.00" fill="none" stroke="#2254AB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="477" cy="106" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<polyline points="477.00,106.00 675.00,106.00" fill="none" stroke="#A85310" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="675" cy="106" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+<rect x="150.0" y="262.08" width="54.0" height="19.84" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="177" y="277.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">冰升温</text>
+<rect x="214.0" y="199.08" width="38.0" height="19.84" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="233" y="214.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#A85310">熔化</text>
+<rect x="192.0" y="244.08" width="86.0" height="19.84" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="235" y="259.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#445E73">冰与水共存</text>
+<rect x="312.0" y="147.08" width="54.0" height="19.84" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="339" y="162.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">水升温</text>
+<rect x="555.0" y="73.08" width="38.0" height="19.84" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="574" y="88.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#A85310">沸腾</text>
+<rect x="520.0" y="120.08" width="118.0" height="19.84" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="579" y="135.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#445E73">水与水蒸气共存</text>
+</svg>

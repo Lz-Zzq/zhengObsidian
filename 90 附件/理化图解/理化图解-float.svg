@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="297" viewBox="0 0 760 297" role="img" aria-label="浮力看浸入液体的体积">
+<title>浮力看浸入液体的体积</title>
+<rect x="0" y="0" width="760" height="297" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">浮力看浸入液体的体积</text>
+<rect x="57" y="110" width="174" height="122" rx="0" fill="#E5EFFF" stroke="none" stroke-width="0"/>
+<polyline points="57.00,65.00 57.00,232.00 231.00,232.00 231.00,65.00" fill="none" stroke="#152E42" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="108" y="74" width="72" height="66" rx="7" fill="#FFF0DA" stroke="#A85310" stroke-width="1.5"/>
+<polyline points="57.00,110.00 231.00,110.00" fill="none" stroke="#2254AB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="144" y="256.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#A85310">漂浮</text>
+<text x="144" y="280.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#445E73">排液只占一部分</text>
+<rect x="293" y="110" width="174" height="122" rx="0" fill="#E5EFFF" stroke="none" stroke-width="0"/>
+<polyline points="293.00,65.00 293.00,232.00 467.00,232.00 467.00,65.00" fill="none" stroke="#152E42" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="344" y="145" width="72" height="66" rx="7" fill="#DAF5EF" stroke="#00786E" stroke-width="1.5"/>
+<polyline points="293.00,110.00 467.00,110.00" fill="none" stroke="#2254AB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="380" y="256.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">悬浮</text>
+<text x="380" y="280.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#445E73">排液等于物体体积</text>
+<rect x="529" y="110" width="174" height="122" rx="0" fill="#E5EFFF" stroke="none" stroke-width="0"/>
+<polyline points="529.00,65.00 529.00,232.00 703.00,232.00 703.00,65.00" fill="none" stroke="#152E42" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="580" y="145" width="72" height="66" rx="7" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.5"/>
+<polyline points="529.00,110.00 703.00,110.00" fill="none" stroke="#2254AB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="616" y="256.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#6741AA">正在下沉</text>
+<text x="616" y="280.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#445E73">已经全部浸没</text>
+<polyline points="670.00,142.00 670.00,215.00" fill="none" stroke="#6741AA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="670.00,215.00 665.83,205.91 674.17,205.91" fill="#6741AA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

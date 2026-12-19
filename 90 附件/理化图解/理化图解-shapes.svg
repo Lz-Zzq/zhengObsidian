@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="409" viewBox="0 0 760 409" role="img" aria-label="从成键方向和孤电子对判断空间构型">
+<title>从成键方向和孤电子对判断空间构型</title>
+<rect x="0" y="0" width="760" height="409" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">从成键方向和孤电子对判断空间构型</text>
+<polyline points="95.00,124.00 267.00,124.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="95.00,130.00 267.00,130.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="95" cy="127" rx="15" ry="15" fill="#FFFFFF" stroke="#B1394F" stroke-width="1.8"/>
+<text x="95" y="131.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#B1394F">O</text>
+<ellipse cx="181" cy="127" rx="15" ry="15" fill="#FFFFFF" stroke="#2254AB" stroke-width="1.8"/>
+<text x="181" y="131.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#2254AB">C</text>
+<ellipse cx="267" cy="127" rx="15" ry="15" fill="#FFFFFF" stroke="#B1394F" stroke-width="1.8"/>
+<text x="267" y="131.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#B1394F">O</text>
+<text x="133.5" y="199.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">CO</text>
+<text x="157.5" y="202.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#152E42">2</text>
+<text x="164.5" y="199.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">　直线形</text>
+<polyline points="551.00,130.00 551.00,66.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="551.0" cy="66.0" rx="15" ry="15" fill="#FFFFFF" stroke="#00786E" stroke-width="1.8"/>
+<text x="551.0" y="70.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#00786E">F</text>
+<polyline points="551.00,130.00 606.43,162.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="606.4256258422041" cy="162.0" rx="15" ry="15" fill="#FFFFFF" stroke="#00786E" stroke-width="1.8"/>
+<text x="606.4256258422041" y="166.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#00786E">F</text>
+<polyline points="551.00,130.00 495.57,162.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="495.57437415779594" cy="162.00000000000003" rx="15" ry="15" fill="#FFFFFF" stroke="#00786E" stroke-width="1.8"/>
+<text x="495.57437415779594" y="166.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#00786E">F</text>
+<ellipse cx="551" cy="130" rx="15" ry="15" fill="#FFFFFF" stroke="#2254AB" stroke-width="1.8"/>
+<text x="551" y="134.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#2254AB">B</text>
+<text x="489.5" y="199.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">BF</text>
+<text x="509.5" y="202.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#152E42">3</text>
+<text x="516.5" y="199.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">　平面三角形</text>
+<polyline points="33.00,219.00 726.00,219.00" fill="none" stroke="#B9CCDA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="133.00,297.00 72.00,328.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="72" cy="328" rx="12" ry="12" fill="#FFFFFF" stroke="#445E73" stroke-width="1.8"/>
+<text x="72" y="332.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="152.22,304.48 150.38,308.12" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="158.63,306.98 156.17,311.82" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="165.04,309.47 161.96,315.53" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="171.45,311.96 167.75,319.24" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="177.86,314.46 173.54,322.94" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="184.26,316.95 179.34,326.65" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="190.67,319.44 185.13,330.36" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="194" cy="328" rx="12" ry="12" fill="#FFFFFF" stroke="#445E73" stroke-width="1.8"/>
+<text x="194" y="332.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="133.00,297.00 133.00,246.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="133" cy="246" rx="12" ry="12" fill="#FFFFFF" stroke="#445E73" stroke-width="1.8"/>
+<text x="133" y="250.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">H</text>
+<polygon points="133.00,297.00 132.05,348.82 145.95,347.18" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="139" cy="348" rx="12" ry="12" fill="#FFFFFF" stroke="#445E73" stroke-width="1.8"/>
+<text x="139" y="352.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">H</text>
+<ellipse cx="133" cy="297" rx="15" ry="15" fill="#FFFFFF" stroke="#2254AB" stroke-width="1.8"/>
+<text x="133" y="301.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#2254AB">C</text>
+<text x="69.5" y="385.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">CH</text>
+<text x="93.5" y="388.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#152E42">4</text>
+<text x="100.5" y="385.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">　正四面体形</text>
+<polyline points="380.00,297.00 319.00,328.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="319" cy="328" rx="12" ry="12" fill="#FFFFFF" stroke="#445E73" stroke-width="1.8"/>
+<text x="319" y="332.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="399.22,304.48 397.38,308.12" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="405.63,306.98 403.17,311.82" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="412.04,309.47 408.96,315.53" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="418.45,311.96 414.75,319.24" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="424.86,314.46 420.54,322.94" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="431.26,316.95 426.34,326.65" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="437.67,319.44 432.13,330.36" fill="none" stroke="#445E73" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="441" cy="328" rx="12" ry="12" fill="#FFFFFF" stroke="#445E73" stroke-width="1.8"/>
+<text x="441" y="332.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">H</text>
+<polygon points="380.00,297.00 379.05,348.82 392.95,347.18" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="386" cy="348" rx="12" ry="12" fill="#FFFFFF" stroke="#445E73" stroke-width="1.8"/>
+<text x="386" y="352.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">H</text>
+<ellipse cx="380" cy="297" rx="15" ry="15" fill="#FFFFFF" stroke="#2254AB" stroke-width="1.8"/>
+<text x="380" y="301.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#2254AB">N</text>
+<ellipse cx="376" cy="268" rx="2.9" ry="2.9" fill="#6741AA" stroke="none" stroke-width="0"/>
+<ellipse cx="384" cy="268" rx="2.9" ry="2.9" fill="#6741AA" stroke="none" stroke-width="0"/>
+<text x="323.0" y="385.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">NH</text>
+<text x="350.0" y="388.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#152E42">3</text>
+<text x="357.0" y="385.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">　三角锥形</text>
+<polyline points="628.00,297.00 580.00,334.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="580" cy="334" rx="12" ry="12" fill="#FFFFFF" stroke="#445E73" stroke-width="1.8"/>
+<text x="580" y="338.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">H</text>
+<polyline points="628.00,297.00 676.00,334.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="676" cy="334" rx="12" ry="12" fill="#FFFFFF" stroke="#445E73" stroke-width="1.8"/>
+<text x="676" y="338.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">H</text>
+<ellipse cx="628" cy="297" rx="15" ry="15" fill="#FFFFFF" stroke="#B1394F" stroke-width="1.8"/>
+<text x="628" y="301.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#B1394F">O</text>
+<ellipse cx="607" cy="274" rx="2.9" ry="2.9" fill="#6741AA" stroke="none" stroke-width="0"/>
+<ellipse cx="615" cy="274" rx="2.9" ry="2.9" fill="#6741AA" stroke="none" stroke-width="0"/>
+<ellipse cx="641" cy="274" rx="2.9" ry="2.9" fill="#6741AA" stroke="none" stroke-width="0"/>
+<ellipse cx="649" cy="274" rx="2.9" ry="2.9" fill="#6741AA" stroke="none" stroke-width="0"/>
+<text x="587.5" y="385.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">H</text>
+<text x="600.5" y="388.8" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#152E42">2</text>
+<text x="607.5" y="385.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#152E42">O　V 形</text>
+</svg>

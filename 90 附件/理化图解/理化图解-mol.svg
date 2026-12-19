@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="302" viewBox="0 0 760 302" role="img" aria-label="物质的量把宏观数据和微粒数连起来">
+<title>物质的量把宏观数据和微粒数连起来</title>
+<rect x="0" y="0" width="760" height="302" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">物质的量把宏观数据和微粒数连起来</text>
+<rect x="29.0" y="63.0" width="166" height="72" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="112" y="94.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">质量 m</text>
+<text x="112" y="116.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">g</text>
+<polyline points="196.00,99.00 292.00,129.00" fill="none" stroke="#445E73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="292.00,129.00 282.97,130.15 285.24,122.91" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="244.0" y="89.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">÷ M</text>
+<rect x="29.0" y="189.0" width="166" height="72" rx="9" fill="#FFF0DA" stroke="#A85310" stroke-width="1.55"/>
+<text x="112" y="219.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A85310">微粒数 N</text>
+<text x="112" y="242.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">个</text>
+<polyline points="196.00,225.00 292.00,195.00" fill="none" stroke="#445E73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="292.00,195.00 285.24,201.09 282.97,193.85" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="242.0" y="246.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">÷ N</text>
+<text x="262.0" y="251.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#152E42">A</text>
+<rect x="565.0" y="63.0" width="166" height="72" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="648" y="94.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">气体体积 V</text>
+<text x="648" y="116.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">L</text>
+<polyline points="564.00,99.00 468.00,129.00" fill="none" stroke="#445E73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="468.00,129.00 474.76,122.91 477.03,130.15" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="514.0" y="89.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">÷ V</text>
+<text x="534.0" y="93.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#152E42">m</text>
+<rect x="565.0" y="189.0" width="166" height="72" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="648" y="219.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">溶液体积 V</text>
+<text x="648" y="242.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">L</text>
+<polyline points="564.00,225.00 468.00,195.00" fill="none" stroke="#445E73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="468.00,195.00 477.03,193.85 474.76,201.09" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="516.0" y="246.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">× c</text>
+<rect x="292.0" y="111.5" width="176" height="101" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="380" y="156.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">物质的量 n</text>
+<text x="380" y="179.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">mol</text>
+<text x="380" y="279.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">反向换算时，乘法和除法互换。</text>
+</svg>

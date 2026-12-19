@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="294" viewBox="0 0 760 294" role="img" aria-label="先合并 A、B 之间的两个电阻">
+<title>先合并 A、B 之间的两个电阻</title>
+<rect x="0" y="0" width="760" height="294" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">先合并 A、B 之间的两个电阻</text>
+<polyline points="359.00,238.00 84.00,238.00 84.00,129.00 332.00,129.00 332.00,79.00 660.00,79.00 660.00,238.00 371.00,238.00" fill="none" stroke="#152E42" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="332.00,129.00 332.00,180.00 660.00,180.00" fill="none" stroke="#152E42" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="168.5" y="119" width="79" height="20" rx="0" fill="#FFFFFF" stroke="#2254AB" stroke-width="2.3"/>
+<text x="208" y="109.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">4 Ω</text>
+<rect x="456.5" y="69" width="79" height="20" rx="0" fill="#FFFFFF" stroke="#00786E" stroke-width="2.3"/>
+<text x="496" y="59.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">6 Ω</text>
+<rect x="456.5" y="170" width="79" height="20" rx="0" fill="#FFFFFF" stroke="#00786E" stroke-width="2.3"/>
+<text x="496" y="160.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">3 Ω</text>
+<ellipse cx="332" cy="129" rx="5" ry="5" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="354" y="134.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">A</text>
+<ellipse cx="660" cy="129" rx="5" ry="5" fill="#152E42" stroke="none" stroke-width="0"/>
+<text x="682" y="134.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">B</text>
+<polyline points="84.00,203.00 84.00,158.00" fill="none" stroke="#2254AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="84.00,158.00 88.17,167.09 79.83,167.09" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="109" y="178.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#2254AB">2 A</text>
+<polyline points="360.00,79.00 423.00,79.00" fill="none" stroke="#00786E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="423.00,79.00 414.27,83.00 414.27,75.00" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="360.00,180.00 423.00,180.00" fill="none" stroke="#00786E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="423.00,180.00 414.27,184.00 414.27,176.00" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="359.00,220.00 359.00,256.00" fill="none" stroke="#152E42" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="371.00,228.00 371.00,248.00" fill="none" stroke="#152E42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="343" y="228.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#152E42">+</text>
+<text x="387" y="228.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#152E42">−</text>
+<text x="365" y="275.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">12 V</text>
+<text x="500" y="134.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#00786E">两支路均为 4 V</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="299" viewBox="0 0 760 299" role="img" aria-label="从玻璃射向空气 · 入射角增大到临界角以后的变化">
+<title>从玻璃射向空气 · 入射角增大到临界角以后的变化</title>
+<rect x="0" y="0" width="760" height="299" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">从玻璃射向空气 · 入射角增大到临界角以后的变化</text>
+<rect x="21" y="152" width="228" height="107" rx="0" fill="#E5EFFF" stroke="none" stroke-width="0"/>
+<polyline points="21.00,152.00 249.00,152.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="135.00,53.00 135.00,253.00" fill="none" stroke="#B9CCDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="36" y="70.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">空气</text>
+<text x="36" y="246.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#2254AB">玻璃</text>
+<polyline points="80.00,247.26 135.00,152.00" fill="none" stroke="#2254AB" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="135.00,152.00 134.08,161.76 127.01,157.67" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="135.00,152.00 214.50,81.89" fill="none" stroke="#00786E" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="214.50,81.89 210.56,90.75 205.21,84.69" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="135.00,191.00 134.66,191.00 134.32,190.99 133.98,190.99 133.64,190.98 133.30,190.96 132.96,190.95 132.62,190.93 132.28,190.90 131.94,190.88 131.60,190.85 131.26,190.82 130.92,190.79 130.59,190.75 130.25,190.71 129.91,190.67 129.57,190.62 129.24,190.57 128.90,190.52 128.56,190.47 128.23,190.41 127.89,190.35 127.56,190.28 127.22,190.22 126.89,190.15 126.56,190.08 126.23,190.00 125.90,189.92 125.57,189.84 125.24,189.76 124.91,189.67 124.58,189.58 124.25,189.49 123.92,189.39 123.60,189.30 123.27,189.19 122.95,189.09 122.63,188.98 122.30,188.88 121.98,188.76 121.66,188.65 121.34,188.53 121.02,188.41 120.71,188.29 120.39,188.16 120.08,188.03 119.76,187.90 119.45,187.77 119.14,187.63 118.83,187.49 118.52,187.35 118.21,187.20 117.90,187.05 117.60,186.90 117.29,186.75 116.99,186.59 116.69,186.43 116.39,186.27 116.09,186.11 115.80,185.94 115.50,185.77" fill="none" stroke="#A85310" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145" y="228.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#152E42">30°</text>
+<text x="135" y="283.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">部分光进入空气</text>
+<rect x="267" y="152" width="228" height="107" rx="0" fill="#E5EFFF" stroke="none" stroke-width="0"/>
+<polyline points="267.00,152.00 495.00,152.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="381.00,53.00 381.00,253.00" fill="none" stroke="#B9CCDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="282" y="70.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">空气</text>
+<text x="282" y="246.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#2254AB">玻璃</text>
+<polyline points="307.67,233.99 381.00,152.00" fill="none" stroke="#2254AB" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="381.00,152.00 378.11,161.36 372.02,155.92" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="381.00,152.00 487.00,152.00" fill="none" stroke="#00786E" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="487.00,152.00 478.18,156.04 478.18,147.96" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="381.00,191.00 380.53,191.00 380.05,190.99 379.58,190.97 379.10,190.95 378.63,190.93 378.16,190.90 377.68,190.86 377.21,190.82 376.74,190.77 376.27,190.71 375.80,190.65 375.33,190.59 374.86,190.51 374.39,190.44 373.92,190.35 373.46,190.26 372.99,190.17 372.53,190.07 372.07,189.96 371.61,189.85 371.15,189.73 370.69,189.61 370.23,189.48 369.78,189.35 369.32,189.21 368.87,189.07 368.42,188.92 367.97,188.76 367.53,188.60 367.08,188.43 366.64,188.26 366.20,188.08 365.76,187.90 365.33,187.71 364.90,187.52 364.46,187.32 364.04,187.12 363.61,186.91 363.19,186.69 362.77,186.48 362.35,186.25 361.93,186.02 361.52,185.79 361.11,185.55 360.71,185.30 360.30,185.05 359.90,184.80 359.50,184.54 359.11,184.28 358.72,184.01 358.33,183.74 357.95,183.46 357.57,183.17 357.19,182.89 356.81,182.60 356.44,182.30 356.08,182.00 355.71,181.69 355.36,181.38 355.00,181.07" fill="none" stroke="#A85310" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="391" y="228.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#152E42">41.8°</text>
+<text x="381" y="283.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">折射光沿界面</text>
+<rect x="513" y="152" width="228" height="107" rx="0" fill="#E5EFFF" stroke="none" stroke-width="0"/>
+<polyline points="513.00,152.00 741.00,152.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="627.00,53.00 627.00,253.00" fill="none" stroke="#B9CCDA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="528" y="70.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#445E73">空气</text>
+<text x="528" y="246.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#2254AB">玻璃</text>
+<polyline points="542.74,222.71 627.00,152.00" fill="none" stroke="#2254AB" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="627.00,152.00 622.80,160.86 617.55,154.60" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="627.00,152.00 711.26,222.71" fill="none" stroke="#A85310" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="711.26,222.71 701.82,220.11 707.07,213.85" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="627.00,191.00 626.43,191.00 625.87,190.98 625.30,190.96 624.73,190.93 624.17,190.90 623.60,190.85 623.04,190.80 622.47,190.74 621.91,190.67 621.35,190.59 620.79,190.50 620.23,190.41 619.67,190.30 619.11,190.19 618.56,190.08 618.01,189.95 617.46,189.81 616.91,189.67 616.36,189.52 615.81,189.36 615.27,189.19 614.73,189.02 614.20,188.84 613.66,188.65 613.13,188.45 612.60,188.24 612.08,188.03 611.55,187.81 611.03,187.58 610.52,187.35 610.01,187.10 609.50,186.85 608.99,186.59 608.49,186.33 607.99,186.06 607.50,185.77 607.01,185.49 606.53,185.19 606.05,184.89 605.57,184.58 605.10,184.27 604.63,183.95 604.17,183.62 603.71,183.28 603.26,182.94 602.81,182.59 602.37,182.24 601.93,181.88 601.50,181.51 601.07,181.13 600.65,180.75 600.24,180.37 599.83,179.98 599.42,179.58 599.02,179.17 598.63,178.76 598.25,178.35 597.87,177.93 597.49,177.50 597.12,177.07" fill="none" stroke="#A85310" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="637" y="228.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#152E42">50°</text>
+<text x="627" y="283.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">发生全反射</text>
+</svg>

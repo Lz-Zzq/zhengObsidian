@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="303" viewBox="0 0 760 303" role="img" aria-label="同样的水蒸气分压，冷却后更接近饱和">
+<title>同样的水蒸气分压，冷却后更接近饱和</title>
+<rect x="0" y="0" width="760" height="303" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">同样的水蒸气分压，冷却后更接近饱和</text>
+<text x="32" y="69.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#445E73">题设数据，单位为 kPa</text>
+<rect x="87" y="86" width="156" height="152" rx="5" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.6"/>
+<rect x="87" y="162" width="156" height="76" rx="5" fill="#DAF5EF" stroke="#00786E" stroke-width="1.6"/>
+<text x="165" y="205.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00786E">实际 2.0</text>
+<text x="165" y="121.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">饱和 4.0</text>
+<text x="165" y="273.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">较暖　50%</text>
+<rect x="347" y="162" width="156" height="76" rx="5" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.6"/>
+<rect x="347" y="162" width="156" height="76" rx="5" fill="#DAF5EF" stroke="#00786E" stroke-width="1.6"/>
+<text x="425" y="205.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00786E">实际 2.0</text>
+<text x="425" y="147.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">饱和 2.0</text>
+<text x="425" y="273.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">冷却到露点　100%</text>
+<polyline points="259.00,199.00 330.00,199.00" fill="none" stroke="#445E73" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="330.00,199.00 321.46,202.92 321.46,195.08" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="297" y="179.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#445E73">冷却</text>
+<rect x="530.0" y="69.0" width="198" height="84" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="629" y="106.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">相对湿度</text>
+<text x="629" y="128.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">实际分压 ÷ 饱和蒸气压</text>
+<text x="629" y="205.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">继续冷却</text>
+<text x="629" y="233.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#445E73">部分水蒸气凝结</text>
+</svg>

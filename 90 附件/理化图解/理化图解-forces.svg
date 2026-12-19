@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="326" viewBox="0 0 760 326" role="img" aria-label="推而不动 · 只画箱子受到的力">
+<title>推而不动 · 只画箱子受到的力</title>
+<rect x="0" y="0" width="760" height="326" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">推而不动 · 只画箱子受到的力</text>
+<rect x="272" y="129" width="213" height="98" rx="7" fill="#E5EFFF" stroke="#2254AB" stroke-width="2"/>
+<polyline points="55.00,228.00 711.00,228.00" fill="none" stroke="#445E73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="379.00,177.00 379.00,301.00" fill="none" stroke="#A85310" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="379.00,301.00 374.75,291.73 383.25,291.73" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="379.00,227.00 379.00,103.00" fill="none" stroke="#00786E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="379.00,103.00 383.25,112.27 374.75,112.27" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="395" y="94.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786E">N　支持力</text>
+<text x="395" y="296.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#A85310">G　重力</text>
+<polyline points="379.00,177.00 527.00,177.00" fill="none" stroke="#2254AB" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="527.00,177.00 517.73,181.25 517.73,172.75" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="379.00,226.00 231.00,226.00" fill="none" stroke="#B1394F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="231.00,226.00 240.27,221.75 240.27,230.25" fill="#B1394F" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="544" y="181.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#2254AB">F　推力</text>
+<text x="182" y="208.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#B1394F">f　静摩擦力</text>
+<ellipse cx="379" cy="177" rx="4" ry="4" fill="#152E42" stroke="none" stroke-width="0"/>
+</svg>

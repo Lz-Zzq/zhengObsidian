@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="312" viewBox="0 0 760 312" role="img" aria-label="面心立方晶胞 · 先看粒子被几个晶胞共享">
+<title>面心立方晶胞 · 先看粒子被几个晶胞共享</title>
+<rect x="0" y="0" width="760" height="312" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">面心立方晶胞 · 先看粒子被几个晶胞共享</text>
+<polyline points="174.00,217.00 325.00,217.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="174.00,62.00 325.00,62.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="174.00,217.00 174.00,62.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="325.00,217.00 325.00,62.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="91.00,270.00 242.00,270.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="91.00,115.00 242.00,115.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="91.00,270.00 91.00,115.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="242.00,270.00 242.00,115.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="91.00,270.00 174.00,217.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="91.00,115.00 174.00,62.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="242.00,270.00 325.00,217.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="242.00,115.00 325.00,62.00" fill="none" stroke="#445E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="91" cy="270" rx="9" ry="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="2.5"/>
+<ellipse cx="174" cy="217" rx="9" ry="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="2.5"/>
+<ellipse cx="91" cy="115" rx="9" ry="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="2.5"/>
+<ellipse cx="174" cy="62" rx="9" ry="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="2.5"/>
+<ellipse cx="242" cy="270" rx="9" ry="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="2.5"/>
+<ellipse cx="325" cy="217" rx="9" ry="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="2.5"/>
+<ellipse cx="242" cy="115" rx="9" ry="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="2.5"/>
+<ellipse cx="325" cy="62" rx="9" ry="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="2.5"/>
+<ellipse cx="132.5" cy="166.0" rx="10" ry="10" fill="#DAF5EF" stroke="#00786E" stroke-width="2.5"/>
+<ellipse cx="208.0" cy="243.5" rx="10" ry="10" fill="#DAF5EF" stroke="#00786E" stroke-width="2.5"/>
+<ellipse cx="166.5" cy="192.5" rx="10" ry="10" fill="#DAF5EF" stroke="#00786E" stroke-width="2.5"/>
+<ellipse cx="283.5" cy="166.0" rx="10" ry="10" fill="#DAF5EF" stroke="#00786E" stroke-width="2.5"/>
+<ellipse cx="208.0" cy="88.5" rx="10" ry="10" fill="#DAF5EF" stroke="#00786E" stroke-width="2.5"/>
+<ellipse cx="249.5" cy="139.5" rx="10" ry="10" fill="#DAF5EF" stroke="#00786E" stroke-width="2.5"/>
+<rect x="363.0" y="63.0" width="352" height="70" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="539" y="93.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">八个顶点　每个贡献 1 / 8</text>
+<text x="539" y="115.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">8 × 1 / 8 = 1</text>
+<rect x="363.0" y="153.0" width="352" height="70" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="539" y="182.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">六个面心　每个贡献 1 / 2</text>
+<text x="539" y="205.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">6 × 1 / 2 = 3</text>
+<text x="539" y="264.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">每个常规晶胞合计 4 个粒子</text>
+</svg>

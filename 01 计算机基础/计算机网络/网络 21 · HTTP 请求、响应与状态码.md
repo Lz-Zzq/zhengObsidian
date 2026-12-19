@@ -5,7 +5,7 @@ aliases:
   - "GET 与 POST"
   - "HTTP 状态码"
   - "幂等性"
-  - "重定向"
+  - "HTTP 重定向"
 tags:
   - 计算机基础/计算机网络
 ---
