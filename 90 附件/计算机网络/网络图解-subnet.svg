@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="245" viewBox="0 0 760 245" role="img" aria-label="一个 /24 怎样分成四个 /26">
+<title>一个 /24 怎样分成四个 /26</title>
+<rect x="0" y="0" width="760" height="245" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">一个 /24 怎样分成四个 /26</text>
+<text x="380" y="76.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#152E42">192.168.10.0/24　　第四段共 256 个地址</text>
+<rect x="25" y="100" width="174" height="89" rx="7" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.5"/>
+<text x="112" y="130.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#2254AB">0 ～ 63</text>
+<text x="112" y="169.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#2254AB">00 xxxxxx</text>
+<rect x="203" y="100" width="174" height="89" rx="7" fill="#DAF5EF" stroke="#00786E" stroke-width="1.5"/>
+<text x="290" y="130.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00786E">64 ～ 127</text>
+<text x="290" y="169.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#00786E">01 xxxxxx</text>
+<rect x="381" y="100" width="174" height="89" rx="7" fill="#FFF0DA" stroke="#A85310" stroke-width="1.5"/>
+<text x="468" y="130.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#A85310">128 ～ 191</text>
+<text x="468" y="169.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#A85310">10 xxxxxx</text>
+<rect x="559" y="100" width="174" height="89" rx="7" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.5"/>
+<text x="646" y="130.3" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#6741AA">192 ～ 255</text>
+<text x="646" y="169.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#6741AA">11 xxxxxx</text>
+<text x="380" y="222.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">前两位决定分块，后六位在块内变化。每块 64 个地址。</text>
+</svg>

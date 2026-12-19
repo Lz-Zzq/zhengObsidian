@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="343" viewBox="0 0 760 343" role="img" aria-label="TCP 三次握手 · 时间向下">
+<title>TCP 三次握手 · 时间向下</title>
+<rect x="0" y="0" width="760" height="343" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">TCP 三次握手 · 时间向下</text>
+<rect x="41.5" y="58.0" width="147" height="42" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="115" y="85.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">客户端</text>
+<rect x="571.5" y="58.0" width="147" height="42" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="645" y="85.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">服务器</text>
+<polyline points="115.00,103.00 115.00,314.00" fill="none" stroke="#445E73" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="115.00,314.00 111.41,306.18 118.59,306.18" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="645.00,103.00 645.00,314.00" fill="none" stroke="#445E73" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="645.00,314.00 641.41,306.18 648.59,306.18" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="115.00,120.00 645.00,160.00" fill="none" stroke="#2254AB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="645.00,160.00 636.00,163.33 636.60,155.35" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="294.5" y="130.08" width="171.0" height="19.84" rx="3" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="380" y="145.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">①  SYN     seq = 100</text>
+<ellipse cx="115" cy="120" rx="4" ry="4" fill="#2254AB" stroke="none" stroke-width="0"/>
+<ellipse cx="645" cy="160" rx="4" ry="4" fill="#2254AB" stroke="none" stroke-width="0"/>
+<polyline points="645.00,190.00 115.00,230.00" fill="none" stroke="#00786E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="115.00,230.00 123.40,225.35 124.00,233.33" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="214.5" y="200.08" width="331.0" height="19.84" rx="3" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="380" y="215.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">②  SYN + ACK     seq = 700     ack = 101</text>
+<ellipse cx="645" cy="190" rx="4" ry="4" fill="#00786E" stroke="none" stroke-width="0"/>
+<ellipse cx="115" cy="230" rx="4" ry="4" fill="#00786E" stroke="none" stroke-width="0"/>
+<polyline points="115.00,260.00 645.00,300.00" fill="none" stroke="#2254AB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="645.00,300.00 636.00,303.33 636.60,295.35" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="242.5" y="270.08" width="275.0" height="19.84" rx="3" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="380" y="285.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">③  ACK     seq = 101     ack = 701</text>
+<ellipse cx="115" cy="260" rx="4" ry="4" fill="#2254AB" stroke="none" stroke-width="0"/>
+<ellipse cx="645" cy="300" rx="4" ry="4" fill="#2254AB" stroke="none" stroke-width="0"/>
+<text x="380" y="325.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">两个方向各有一套序号</text>
+</svg>

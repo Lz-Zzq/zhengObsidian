@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="286" viewBox="0 0 760 286" role="img" aria-label="跨网发送 · 网络地址与本跳地址分开看">
+<title>跨网发送 · 网络地址与本跳地址分开看</title>
+<rect x="0" y="0" width="760" height="286" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">跨网发送 · 网络地址与本跳地址分开看</text>
+<rect x="21.5" y="87.5" width="143" height="71" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="93" y="118.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">电脑 A</text>
+<text x="93" y="140.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">A 的网络</text>
+<rect x="593.5" y="87.5" width="143" height="71" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="665" y="118.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">服务器 S</text>
+<text x="665" y="140.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">S 的网络</text>
+<rect x="299.0" y="87.5" width="162" height="71" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="380" y="118.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">路由器 R</text>
+<text x="380" y="140.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">左接口     右接口</text>
+<polyline points="165.00,123.00 299.00,123.00" fill="none" stroke="#2254AB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="299.00,123.00 290.46,126.92 290.46,119.08" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="461.00,123.00 593.00,123.00" fill="none" stroke="#6741AA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="593.00,123.00 584.46,126.92 584.46,119.08" fill="#6741AA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="233" y="97.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">A → R 左</text>
+<text x="527" y="97.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#6741AA">R 右 → S</text>
+<text x="233" y="159.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#2254AB">TTL 64</text>
+<text x="527" y="159.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#6741AA">TTL 63</text>
+<polyline points="92.00,211.00 666.00,211.00" fill="none" stroke="#00786E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="666.00,211.00 657.82,214.75 657.82,207.25" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="279.0" y="200.46" width="202.0" height="21.08" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="380" y="216.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">IP 的源与目的仍是 A → S</text>
+<text x="380" y="264.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">每段以太网重建本跳帧。这里没有地址转换。</text>
+</svg>

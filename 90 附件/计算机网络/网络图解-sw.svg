@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="259" viewBox="0 0 760 259" role="img" aria-label="从一个空的地址表开始">
+<title>从一个空的地址表开始</title>
+<rect x="0" y="0" width="760" height="259" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">从一个空的地址表开始</text>
+<polyline points="260.00,117.00 139.00,187.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="139.00,187.00 144.20,179.66 147.96,186.15" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="260.00,117.00 254.80,124.34 251.04,117.85" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="247.5" y="94.7" width="25.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="260" y="109.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#2254AB">P1</text>
+<rect x="68.0" y="189.0" width="142" height="46" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="139" y="217.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">终端 A</text>
+<polyline points="380.00,117.00 380.00,187.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="380.00,187.00 376.25,178.82 383.75,178.82" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="380.00,117.00 383.75,125.18 376.25,125.18" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="367.5" y="94.7" width="25.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="380" y="109.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#2254AB">P2</text>
+<rect x="309.0" y="189.0" width="142" height="46" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="380" y="217.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">终端 B</text>
+<polyline points="500.00,117.00 621.00,187.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="621.00,187.00 612.04,186.15 615.80,179.66" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="500.00,117.00 508.96,117.85 505.20,124.34" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="487.5" y="94.7" width="25.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="500" y="109.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#2254AB">P3</text>
+<rect x="550.0" y="189.0" width="142" height="46" rx="9" fill="#FFF0DA" stroke="#A85310" stroke-width="1.55"/>
+<text x="621" y="217.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A85310">终端 C</text>
+<rect x="197" y="55" width="366" height="68" rx="9" fill="#FFFFFF" stroke="#2254AB" stroke-width="2"/>
+<text x="380" y="82.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152E42">二层交换机   ·   同一 VLAN</text>
+<rect x="226.5" y="95.0" width="67" height="26" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="260" y="114.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">P1</text>
+<rect x="346.5" y="95.0" width="67" height="26" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="380" y="114.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">P2</text>
+<rect x="466.5" y="95.0" width="67" height="26" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="500" y="114.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">P3</text>
+</svg>

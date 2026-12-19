@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="301" viewBox="0 0 760 301" role="img" aria-label="一条物理干道，两个广播域">
+<title>一条物理干道，两个广播域</title>
+<rect x="0" y="0" width="760" height="301" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">一条物理干道，两个广播域</text>
+<rect x="165.0" y="123.0" width="130" height="84" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="230" y="159.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">交换机 甲</text>
+<text x="230" y="182.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">VLAN 10 / 20</text>
+<polyline points="110.00,92.00 165.00,143.00" fill="none" stroke="#2254AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="19.5" y="59.5" width="95" height="65" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="67" y="87.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">A</text>
+<text x="67" y="109.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">VLAN 10</text>
+<polyline points="110.00,239.00 165.00,187.00" fill="none" stroke="#00786E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="19.5" y="206.5" width="95" height="65" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="67" y="233.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">B</text>
+<text x="67" y="256.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">VLAN 20</text>
+<rect x="465.0" y="123.0" width="130" height="84" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="530" y="159.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">交换机 乙</text>
+<text x="530" y="182.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">VLAN 10 / 20</text>
+<polyline points="650.00,92.00 595.00,143.00" fill="none" stroke="#2254AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="645.5" y="59.5" width="95" height="65" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="693" y="87.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">C</text>
+<text x="693" y="109.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">VLAN 10</text>
+<polyline points="650.00,239.00 595.00,187.00" fill="none" stroke="#00786E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="645.5" y="206.5" width="95" height="65" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="693" y="233.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">D</text>
+<text x="693" y="256.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">VLAN 20</text>
+<polyline points="296.00,150.00 464.00,150.00" fill="none" stroke="#2254AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="464.00,150.00 454.91,154.17 454.91,145.83" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="296.00,150.00 305.09,145.83 305.09,154.17" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="345.5" y="140.7" width="69.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="380" y="155.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#2254AB">VLAN 10</text>
+<polyline points="296.00,182.00 464.00,182.00" fill="none" stroke="#00786E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="464.00,182.00 454.91,186.17 454.91,177.83" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="296.00,182.00 305.09,177.83 305.09,186.17" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="345.5" y="172.7" width="69.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="380" y="187.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#00786E">VLAN 20</text>
+<text x="380" y="118.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#6741AA">Trunk</text>
+<text x="380" y="261.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#445E73">A 的广播能到 C，B 的广播能到 D</text>
+</svg>

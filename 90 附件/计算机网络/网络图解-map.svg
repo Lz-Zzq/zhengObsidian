@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="281" viewBox="0 0 760 281" role="img" aria-label="一次访问经过哪些设备">
+<title>一次访问经过哪些设备</title>
+<rect x="0" y="0" width="760" height="281" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">一次访问经过哪些设备</text>
+<polyline points="168.00,118.00 248.00,118.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="248.00,118.00 239.82,121.75 239.82,114.25" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="168.00,118.00 176.18,114.25 176.18,121.75" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="437.00,118.00 491.00,118.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="491.00,118.00 482.82,121.75 482.82,114.25" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="437.00,118.00 445.18,114.25 445.18,121.75" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="583.00,118.00 628.00,118.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="628.00,118.00 619.82,121.75 619.82,114.25" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="583.00,118.00 591.18,114.25 591.18,121.75" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="19.0" y="85.5" width="150" height="65" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="94" y="113.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">电脑 A</text>
+<text x="94" y="135.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">.34 / 24</text>
+<rect x="244.5" y="85.5" width="193" height="65" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="341" y="113.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">网关 G 与解析器</text>
+<text x="341" y="135.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">192.168.10.1</text>
+<ellipse cx="536" cy="118" rx="44" ry="44" fill="#FFF0DA" stroke="#A85310" stroke-width="2"/>
+<text x="536" y="124.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#A85310">互联网</text>
+<rect x="623.5" y="85.5" width="121" height="65" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="684" y="113.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">网站 S</text>
+<text x="684" y="135.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">203.0.113.80</text>
+<text x="94" y="70.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#2254AB">192.168.10.34</text>
+<polyline points="95.00,192.00 341.00,192.00" fill="none" stroke="#00786E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="341.00,192.00 332.46,195.92 332.46,188.08" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="95.00,192.00 103.54,188.08 103.54,195.92" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="218" y="177.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#00786E">① 查询名称，取回地址</text>
+<polyline points="95.00,247.00 684.00,247.00" fill="none" stroke="#6741AA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="684.00,247.00 675.46,250.92 675.46,243.08" fill="#6741AA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="95.00,247.00 103.54,243.08 103.54,250.92" fill="#6741AA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="389" y="232.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#6741AA">② 经由网关与服务器通信，获取网页</text>
+</svg>

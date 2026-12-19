@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="308" viewBox="0 0 760 308" role="img" aria-label="NAT 模式 · 三个“本机”视角">
+<title>NAT 模式 · 三个“本机”视角</title>
+<rect x="0" y="0" width="760" height="308" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">NAT 模式 · 三个“本机”视角</text>
+<rect x="22" y="55" width="561" height="233" rx="12" fill="#FFFFFF" stroke="#B9CCDA" stroke-width="2"/>
+<text x="44" y="82.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#445E73">宿主计算机</text>
+<rect x="43.0" y="102.5" width="170" height="65" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="128" y="129.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">虚拟机</text>
+<text x="128" y="152.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">自己的 127.0.0.1</text>
+<rect x="43.0" y="204.5" width="170" height="65" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="128" y="231.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">宿主虚拟接口</text>
+<text x="128" y="254.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">宿主也有自己的回环</text>
+<rect x="272.5" y="152.5" width="125" height="65" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="335" y="179.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">虚拟交换机</text>
+<text x="335" y="202.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">虚拟私网</text>
+<polyline points="213.00,135.00 273.00,172.00" fill="none" stroke="#445E73" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="273.00,172.00 263.67,170.85 267.78,164.18" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="213.00,135.00 222.33,136.15 218.22,142.82" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="213.00,237.00 273.00,198.00" fill="none" stroke="#445E73" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="273.00,198.00 267.97,205.94 263.70,199.37" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="213.00,237.00 218.03,229.06 222.30,235.63" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="398.00,185.00 437.00,185.00" fill="none" stroke="#445E73" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="437.00,185.00 428.46,188.92 428.46,181.08" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="398.00,185.00 406.54,181.08 406.54,188.92" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="437.0" y="152.5" width="128" height="65" rx="9" fill="#FFF0DA" stroke="#A85310" stroke-width="1.55"/>
+<text x="501" y="179.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A85310">虚拟网关</text>
+<text x="501" y="202.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">做地址转换</text>
+<polyline points="566.00,185.00 630.00,185.00" fill="none" stroke="#445E73" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="630.00,185.00 621.46,188.92 621.46,181.08" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="566.00,185.00 574.54,181.08 574.54,188.92" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="628.5" y="159.0" width="115" height="52" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="686" y="190.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">外部网络</text>
+</svg>

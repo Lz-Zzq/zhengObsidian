@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-label="域名解析 · 谁负责继续问">
+<title>域名解析 · 谁负责继续问</title>
+<rect x="0" y="0" width="760" height="320" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">域名解析 · 谁负责继续问</text>
+<rect x="24.0" y="146.5" width="130" height="65" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="89" y="173.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">客户端</text>
+<text x="89" y="196.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">要最终答案</text>
+<rect x="254.0" y="146.5" width="158" height="65" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="333" y="173.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">递归解析器</text>
+<text x="333" y="196.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">查缓存或继续问</text>
+<polyline points="154.00,179.00 254.00,179.00" fill="none" stroke="#2254AB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="254.00,179.00 245.46,182.92 245.46,175.08" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="154.00,179.00 162.54,175.08 162.54,182.92" fill="#2254AB" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="204" y="160.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#2254AB">① 递归</text>
+<rect x="538.5" y="49.5" width="199" height="65" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="638" y="77.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">根</text>
+<text x="638" y="99.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">指向下一层</text>
+<polyline points="412.00,159.00 539.00,82.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="539.00,82.00 533.95,89.45 530.06,83.03" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="412.00,159.00 417.05,151.55 420.94,157.97" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="463.5" y="109.96000000000001" width="23.0" height="21.08" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="475" y="126.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#152E42">②</text>
+<rect x="538.5" y="145.5" width="199" height="65" rx="9" fill="#FFF0DA" stroke="#A85310" stroke-width="1.55"/>
+<text x="638" y="172.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A85310">顶级域</text>
+<text x="638" y="195.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">指向权威服务器</text>
+<polyline points="412.00,179.00 539.00,178.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="539.00,178.00 530.85,181.82 530.79,174.31" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="412.00,179.00 420.15,175.18 420.21,182.69" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="463.5" y="167.96" width="23.0" height="21.08" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="475" y="184.4" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#152E42">③</text>
+<rect x="538.5" y="241.5" width="199" height="65" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="638" y="268.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">区域权威服务器</text>
+<text x="638" y="291.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">返回记录</text>
+<polyline points="412.00,199.00 539.00,274.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="539.00,274.00 530.05,273.07 533.86,266.61" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="412.00,199.00 420.95,199.93 417.14,206.39" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="463.5" y="225.96" width="23.0" height="21.08" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="475" y="242.4" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#152E42">④</text>
+<text x="216" y="284.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#445E73">右侧按指引逐级迭代查询</text>
+</svg>

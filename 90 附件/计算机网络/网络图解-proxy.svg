@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="259" viewBox="0 0 760 259" role="img" aria-label="一份资源可能在哪里得到响应">
+<title>一份资源可能在哪里得到响应</title>
+<rect x="0" y="0" width="760" height="259" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">一份资源可能在哪里得到响应</text>
+<rect x="31.0" y="84.5" width="138" height="65" rx="9" fill="#E5EFFF" stroke="#2254AB" stroke-width="1.55"/>
+<text x="100" y="112.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#2254AB">浏览器</text>
+<text x="100" y="134.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">本地缓存</text>
+<rect x="218.0" y="84.5" width="138" height="65" rx="9" fill="#DAF5EF" stroke="#00786E" stroke-width="1.55"/>
+<text x="287" y="112.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00786E">CDN 边缘</text>
+<text x="287" y="134.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">边缘缓存</text>
+<polyline points="170.00,117.00 217.00,117.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="217.00,117.00 208.82,120.75 208.82,113.25" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="170.00,117.00 178.18,113.25 178.18,120.75" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="405.0" y="84.5" width="138" height="65" rx="9" fill="#FFF0DA" stroke="#A85310" stroke-width="1.55"/>
+<text x="474" y="112.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A85310">反向代理</text>
+<text x="474" y="134.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">选择后端</text>
+<polyline points="357.00,117.00 404.00,117.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="404.00,117.00 395.82,120.75 395.82,113.25" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="357.00,117.00 365.18,113.25 365.18,120.75" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="592.0" y="84.5" width="138" height="65" rx="9" fill="#EEE7FF" stroke="#6741AA" stroke-width="1.55"/>
+<text x="661" y="112.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#6741AA">网站应用</text>
+<text x="661" y="134.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#152E42">生成内容</text>
+<polyline points="544.00,117.00 591.00,117.00" fill="none" stroke="#445E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="591.00,117.00 582.82,120.75 582.82,113.25" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="544.00,117.00 552.18,113.25 552.18,120.75" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="100.00,150.00 100.00,191.00" fill="none" stroke="#00786E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="287.00,150.00 287.00,191.00" fill="none" stroke="#00786E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="194" y="216.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#00786E">命中可用副本时可提前返回</text>
+<polyline points="474.00,150.00 474.00,191.00" fill="none" stroke="#6741AA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="661.00,150.00 661.00,191.00" fill="none" stroke="#6741AA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="565" y="216.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#6741AA">需要上游时再把请求送过去</text>
+</svg>

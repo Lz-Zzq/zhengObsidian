@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="301" viewBox="0 0 760 301" role="img" aria-label="一段链路上的时间 · 先发出的位先到">
+<title>一段链路上的时间 · 先发出的位先到</title>
+<rect x="0" y="0" width="760" height="301" rx="14" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<rect x="18" y="17" width="5" height="22" rx="2" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="34" y="34.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#152E42">一段链路上的时间 · 先发出的位先到</text>
+<polyline points="102.00,91.00 737.00,91.00" fill="none" stroke="#445E73" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="737.00,91.00 729.09,94.63 729.09,87.37" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="21" y="97.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#152E42">发送端</text>
+<polyline points="102.00,229.00 737.00,229.00" fill="none" stroke="#445E73" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="737.00,229.00 729.09,232.63 729.09,225.37" fill="#445E73" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="21" y="234.9" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#152E42">接收端</text>
+<polygon points="137.00,91.00 303.00,91.00 661.00,229.00 495.00,229.00" fill="#E5EFFF" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="137.00,91.00 303.00,91.00" fill="none" stroke="#2254AB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="495.00,229.00 661.00,229.00" fill="none" stroke="#2254AB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="137.00,91.00 495.00,229.00" fill="none" stroke="#00786E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="495.00,229.00 485.52,229.59 488.37,222.20" fill="#00786E" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="137" cy="91" rx="4" ry="4" fill="#00786E" stroke="none" stroke-width="0"/>
+<ellipse cx="495" cy="229" rx="4" ry="4" fill="#00786E" stroke="none" stroke-width="0"/>
+<text x="495" y="256.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#00786E">首位到达</text>
+<polyline points="303.00,91.00 661.00,229.00" fill="none" stroke="#A85310" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="661.00,229.00 651.52,229.59 654.37,222.20" fill="#A85310" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="303" cy="91" rx="4" ry="4" fill="#A85310" stroke="none" stroke-width="0"/>
+<ellipse cx="661" cy="229" rx="4" ry="4" fill="#A85310" stroke="none" stroke-width="0"/>
+<text x="661" y="256.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#A85310">末位到达</text>
+<text x="220" y="74.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#2254AB">发送用时  L / R</text>
+<rect x="359.0" y="149.08" width="86.0" height="19.84" rx="3" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="402" y="164.6" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152E42">传播  d / v</text>
+<polyline points="137.00,279.00 661.00,279.00" fill="none" stroke="#6741AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="661.00,279.00 652.82,282.75 652.82,275.25" fill="#6741AA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="137.00,279.00 145.18,275.25 145.18,282.75" fill="#6741AA" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="331.5" y="269.7" width="131.0" height="18.6" rx="3" fill="#F6F9FC" stroke="none" stroke-width="0"/>
+<text x="397" y="284.2" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#6741AA">总计  L / R ＋ d / v</text>
+</svg>
